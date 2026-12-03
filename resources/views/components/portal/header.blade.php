@@ -27,7 +27,7 @@
             <img class="brand-logo" src="{{ asset('images/logo-bps-mark.png') }}" alt="BPS" style="height: 38px; width: auto; display: block;" />
             <span class="brand-text">
                 <span class="name d-block">SPBU</span>
-                <span class="sub d-block">Satu Pintu Bagian Umum · BPS Nunukan</span>
+                <span class="sub d-block">Satu Pintu Bagian Umum · BPS Kabupaten Nunukan</span>
             </span>
         </a>
 

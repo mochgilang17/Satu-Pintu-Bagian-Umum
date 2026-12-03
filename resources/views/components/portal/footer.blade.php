@@ -16,12 +16,6 @@
                     <img src="{{ asset('images/logo-bps-mark.png') }}" alt="BPS" style="height: 36px; width: auto; display: block;" />
                     <span class="name">{{ $siteName }}</span>
                 </div>
-                <div style="font-size:11.5px; color:#93B4C6; margin:-8px 0 14px 48px; letter-spacing:.02em">
-                    Satu Pintu Bagian Umum
-                </div>
-                <div class="mb-3">
-                    <img src="{{ asset('images/logo-bps-nunukan.png') }}" alt="Badan Pusat Statistik Kabupaten Nunukan" style="height: 34px; width: auto; filter: brightness(0) invert(1); opacity: .92;" />
-                </div>
                 @if ($address)
                     <p>{{ $address }}</p>
                 @endif
