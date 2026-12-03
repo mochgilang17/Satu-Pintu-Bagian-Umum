@@ -36,7 +36,8 @@
                 <img src="{{ asset('images/logo-bps-mark.png') }}" alt="BPS" style="height: 38px; width: auto;" />
                 <div>
                     <div class="text-white fw-bold" style="font-size:15px">SPBU</div>
-                    <div style="font-size:11.5px;color:#93B4C6">{{ $officeName }}</div>
+                    <div style="font-size:11.5px;color:#93B4C6">Satu Pintu Bagian Umum</div>
+                    <div style="font-size:10.5px;color:#7FA0B2">{{ $officeName }}</div>
                 </div>
             </div>
 

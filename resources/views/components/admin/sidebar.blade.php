@@ -49,7 +49,8 @@
         </span>
         <div>
             <div class="name">SPBU</div>
-            <div class="sub">{{ $isAdmin ? 'Admin Panel' : 'Portal Pengguna' }}</div>
+            <div class="sub">Satu Pintu Bagian Umum</div>
+            <div class="sub" style="font-size:9.5px; opacity:.72">{{ $isAdmin ? 'Admin Panel' : 'Portal Pengguna' }}</div>
         </div>
     </div>
 
