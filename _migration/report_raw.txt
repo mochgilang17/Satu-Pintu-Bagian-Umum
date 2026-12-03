@@ -1,0 +1,682 @@
+====================================================================================================
+URL: /view/spbu-6504/home
+TITLE: SPBU
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * "SELAMAT DATANG DI SPBU BPS KABUPATEN NUNUKAN"
+  * Daftar Isi Satu Portal Bagian Umum
+  * 1.
+  * Kepegawaian
+  * 1. 1 .
+  * Data Pegawai
+  * 1.2.
+  * Struktur Organisasi dan Statistik Kepegawaian
+  * 1.3.
+  * Layanan Kepegawaian
+  * 1.3.1.
+  * Kelengkapan Kenaikan Pangkat
+  * 1.3.2.
+  * Kelengkapan Pembuatan KARIS/KARSU
+  * 1.3. 3 .
+  * Alur Tugas Belajar
+  * 1.3. 4 .
+  * Alur Izin Belajar
+  * 1.3. 5 .
+  * Usul Gelar
+  * 1.3.6.
+  * Konseling
+  * 1.3.7.
+  * Disiplin Pegawai
+  * 1.4.
+  * Matriks Beban Kerja 2026
+  * 1. 5 .
+  * SAPA "360"
+  * 2. Keuangan & Anggaran
+  * 2.1.
+  * Pedoman Administrasi Keuangan 🔒
+  * 2.2.
+  * Kartu Kendali SPM 🔒
+  * 2.3
+  * SBM, SHKS 🔒
+  * 2.4
+  * DIPA/POK 🔒
+  * 2.5
+  * Digilasisasi SPM 2026
+  * 2. 6
+  * SPI 🔒
+  * E Monev Bappenas
+  * 3.
+  * Kearsipan
+  * 3.1
+  * Penomoran 2026
+  * 3.2
+  * Tata Naskah Dinas
+  * 3.3
+  * SK KPA
+  * 3.4
+  * SK Kepala
+  * 3.5
+  * Surat Masuk 🔒
+  * 3.6
+  * Srikandi
+  * 4.
+  * Kehumasan
+  * 4.1
+  * Pedoman dan SOP
+  * 4.2
+  * Media Sosial
+  * 4. 3
+  * Matriks Beban Kerja HumPro
+  * 4.4
+  * Digitalisasi
+  * 5.
+  * Hukum dan Organisasi
+  * 5.1
+  * Peraturan Kepegawaian
+  * 5.2
+  * Peraturan Keuangan
+  * 5.3
+  * Peraturan S AKIP
+  * 5.4
+  * Peraturan Tentang Organisasi BPS
+  * 5.5
+  * Kapka Mitra Statistik
+  * 5.6
+  * Peraturan Lain
+  * 6.
+  * Persediaan dan BMN
+  * 7.
+  * Perlengkapan dan Rumah Tangga
+  * 7.1
+  * Form Saran Pengembangan Kantor
+  * 7.2 Tentang Pegawai Outsourcing
+  * 7.2.1
+  * Laporan Penyedia
+  * Database Pegawai
+  * 7.2.3
+  * Jadwal Satpam
+  * 8.
+  * Masterlink
+  * VISI BPS
+  * “Lembaga statistik yang independen, terpercaya, dan berperan aktif dalam mendukung perumusan kebijakan berbasis data bersama Indonesia Maju menuju Indonesia Emas”
+  * MISI BPS
+  * Menyediakan statistik berkualitas yang berstandar nasional dan internasional untuk mendukung perumusan kebijakan yang efektif
+  * Membina dan mengoordinasikan Kementerian/Lembaga, Pemerintah Daerah, dan instansi lainnya melalui Sistem Statistik Nasional yang berkesinambungan
+  * Mewujudkan pelayanan prima di bidang statistik guna mendukung terciptanya Sistem Statistik Nasional yang andal, dan
+  * Membangun sumber daya manusia yang unggul dan adaptif, berlandaskan nilai profesionalisme, integritas, dan amanah.
+  * Tutorial SPBU
+  * Testimoni SPBU
+  * SK TIM
+  * SK Tim Aksi Perubahan.pdf
+---------------------------------------- LINKS
+  -> [Kepegawaian] /view/spbu-6504/kepegawaian
+  -> [Data Pegawai] /view/spbu-6504/kepegawaian/data-pegawai
+  -> [Struktur Organisasi dan Statistik Kepegawaian] /view/spbu-6504/kepegawaian/struktur-organisasi-dan-statistik-kepegawaian
+  -> [Layanan Kepegawaian] /view/spbu-6504/kepegawaian/layanan-kepegawaian
+  -> [Kelengkapan Kenaikan Pangkat] /view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-kenaikan-pangkat
+  -> [Kelengkapan Pembuatan KARIS/KARSU] /view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu
+  -> [Alur Tugas Belajar] /view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-tugas-belajar
+  -> [Alur Izin Belajar] /view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-izin-belajar
+  -> [Usul Gelar] /view/spbu-6504/kepegawaian/layanan-kepegawaian/usul-gelar
+  -> [Konseling] /view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling
+  -> [Disiplin Pegawai] /view/spbu-6504/kepegawaian/layanan-kepegawaian/disiplin-kepegawaian
+  -> [Matriks Beban Kerja 2026] https://docs.google.com/spreadsheets/d/1QJx_CAmvKGEMxLyZ6pDzYHUw1OKSLc29K3yX8t4ZIKE/edit?usp=sharing
+  -> [SAPA "360"] /view/spbu-6504/kepegawaian/sapa-360
+  -> [2. Keuangan & Anggaran] /view/spbu-6504/keuangan-dan-anggaran
+  -> [Pedoman Administrasi Keuangan] https://drive.google.com/drive/u/0/folders/1jz6RwviYd0C2TQA1UeeLEgrSYzgklGdE
+  -> [Kartu Kendali SPM] https://drive.google.com/drive/folders/1CgEJEe6kyq7dRcPgnIOHoA4u95hTYbiR?usp=drive_link
+  -> [SBM, SHKS] https://drive.google.com/drive/folders/1jZRYRa_6ud2mwvBiHDO8Nl89poNj-enS?usp=drive_link
+  -> [DIPA/POK] https://drive.google.com/drive/folders/1mPU_sE69prW6Zcn55hf7aduO78B_lOtX?usp=drive_link
+  -> [Digilasisasi SPM 2026] https://docs.google.com/spreadsheets/d/1rjtahHWeXPN3b2Sj7A5woYL4KihivWch7y3gWw8LGzk/edit?usp=sharing
+  -> [SPI] https://drive.google.com/drive/folders/1wONBGnU9RuXlwXngV5Ec7vBXLnT__gFM?usp=drive_link
+  -> [E Monev Bappenas] https://drive.google.com/drive/folders/1juZQ_4feflY9JdA9X8Zaz0OGOAk0Ty_u?usp=drive_link
+  -> [Kearsipan] /view/spbu-6504/kearsipan
+  -> [Penomoran 2026] https://docs.google.com/spreadsheets/d/1In25InaRXWDYqGzWt0wBZolN5VYYgEHC/edit?gid=1111151683#gid=1111151683
+  -> [Tata Naskah Dinas] https://docs.google.com/spreadsheets/d/1YtRVh0DVxPxssoo42HaHpDJkO6EJko6X/edit?usp=drive_link&ouid=117559563068110387151&rtpof=true&sd=true
+  -> [SK KPA] https://drive.google.com/drive/folders/18Lp3E-Zv58K-deallbCpX8DLLAeOrgNm?usp=drive_link
+  -> [SK Kepala] https://drive.google.com/drive/folders/1T4Z0RM8MNFZp1pRPAP_BRacU6WED1dX7?usp=drive_link
+  -> [Surat Masuk] https://drive.google.com/drive/folders/1nsrx4fUZDyQzi_bFxzv9dGjPcl2GJ_8u?usp=drive_link
+  -> [Srikandi] https://srikandi.arsip.go.id/auth/login
+  -> [Kehumasan] /view/spbu-6504/kehumasan
+  -> [Pedoman dan SOP] https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link
+  -> [Media Sosial] https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link
+  -> [Matriks Beban Kerja HumPro] https://docs.google.com/spreadsheets/d/1HpzcpW5-2KJN-oxNfg8FoMFi2xPe3dcAsVknXjyJEfI/edit?usp=sharing
+  -> [Digitalisasi] https://drive.google.com/drive/folders/1kObvNw2jBnIUHp2W7uJ6DEZHc6WRfXx5?usp=drive_link
+  -> [Hukum dan Organisasi] /view/spbu-6504/hukum-dan-organisasi
+  -> [Peraturan Kepegawaian] https://drive.google.com/drive/folders/1v4Yq9ckG00HRshiz0wFeWLQpKJpKgiQB?usp=drive_link
+  -> [Peraturan Keuangan] https://drive.google.com/drive/folders/1DMTnuvOKierlgobwMt-sCeL55S5K6Kd4?usp=drive_link
+  -> [Peraturan S AKIP] https://drive.google.com/drive/folders/1rn2SLfMBGUI6CuwYChFNQ_zIRbsHFzBB?usp=drive_link
+  -> [Peraturan Tentang Organisasi BPS] https://drive.google.com/drive/folders/1a2DjVxBkF07hiNzNHhB37BiVf8ieg9Wl?usp=drive_link
+  -> [Kapka Mitra Statistik] https://drive.google.com/drive/folders/1zeyj6XXJonuWnmgCWQlboZJPdAdVfcZV?usp=drive_link
+  -> [Peraturan Lain] https://drive.google.com/drive/folders/1FepgCmOkR05uhub22LiVG30e6kGZxDJN?usp=drive_link
+  -> [Persediaan dan BMN] /view/spbu-6504/persediaan-dan-bmn
+  -> [Perlengkapan dan Rumah Tangga] /view/spbu-6504/perlengkapan-dan-rumah-tangga
+  -> [Form Saran Pengembangan Kantor] https://docs.google.com/forms/d/e/1FAIpQLSeQ6c1BJERMBtWTeN95pMr_ib3df8xb4SnHRoVFCmUPSiXO-Q/viewform
+  -> [Laporan Penyedia] https://drive.google.com/drive/folders/1uuonRv67PRFJBH6eUkiKFMalLiFFHdxW?usp=drive_link
+  -> [Database Pegawai] https://docs.google.com/spreadsheets/d/1nrCRdfQnosgluPnsi4_5CBCU8zIfNDQKW6k-GWcH3po/edit?gid=0#gid=0
+  -> [Jadwal Satpam] https://drive.google.com/drive/folders/1hVS8eSSiGxw6rriIUU99OpWGKidPTLJS?usp=drive_link
+  -> [Masterlink] https://docs.google.com/spreadsheets/d/1qPbJ6K3ME9mSrPmfuuaxC8mLTBuk4Huy/edit?usp=drive_link&ouid=117559563068110387151&rtpof=true&sd=true
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian
+TITLE: SPBU - Kepegawaian
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Kepegawaian
+  * Struktur Organisasi dan Statistik Kepegawaian
+  * Database Pegawai
+  * Layanan Pegawai
+  * Matriks Beban Kerja
+  * Halaman ini menyajikan struktur organisasi BPS Kabupaten Nunukan secara lengkap, mulai dari unit kerja hingga jabatan fungsional.
+  * Halaman ini menampilkan database pegawai BPS Kabupaten Nunukan, termasuk informasi nama, jabatan, dan unit kerja masing-masing pegawai.
+  * Menyediakan informasi terkait berbagai layanan kepegawaian bagi pegawai BPS Kabupaten Nunukan, seperti kenaikan pangkat, cuti, dan mutasi
+  * Matriks Beban Kerja pegawai BPS Kabupaten Nunukan yang menggambarkan rincian tugas dan volume pekerjaan masing-masing pegawai
+---------------------------------------- LINKS
+  -> [Struktur Organisasi dan Statistik Kepegawaian] https://drive.google.com/file/d/1J9xLNvkpKuNhsJUAuBjZOxpk63cICF1t/view?usp=sharing
+  -> [Database Pegawai] https://docs.google.com/spreadsheets/d/1iIuKSCZWhRLWQGRRYhMazbXlwnIMY_yC/edit?usp=sharing&ouid=117559563068110387151&rtpof=true&sd=true
+  -> [Matriks Beban Kerja] https://drive.google.com/drive/folders/1YrrKYk8gCDp_kqSydJrNpwDW49hwaxbG?usp=drive_link
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/data-pegawai
+TITLE: SPBU - Data Pegawai
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Data Pegawai
+  * Daftar Pegawai_20250608142419.xlsx
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/layanan-kepegawaian
+TITLE: SPBU - Layanan Kepegawaian
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Layanan Kepegawaian
+  * Karir Kepegawaian
+  * Kelengkapan Kenaikan Pangkat
+  * Alur Tugas Belajar
+  * Alur Izin Belajar
+  * Usul Gelar
+  * Disiplin Kepegawaian
+  * Layanan Konseling
+  * Kelengkapan Pembuatan Karis/ Karisu
+---------------------------------------- LINKS
+  -> [Layanan Konseling] /view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling
+  -> [Kelengkapan Pembuatan Karis/ Karisu] /view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-tugas-belajar
+TITLE: SPBU - Alur Tugas Belajar
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Alur Tugas Belajar
+  * ALUR PENGAJUAN TUGAS BELAJAR ASN BPS.pdf
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-izin-belajar
+TITLE: SPBU - Alur Izin Belajar
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Alur Izin Belajar
+  * ALUR PENGAJUAN IZIN BELAJAR ASN.pdf
+  * Flowchart
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/layanan-kepegawaian/disiplin-kepegawaian
+TITLE: SPBU - Disiplin Kepegawaian
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Disiplin Kepegawaian
+  * HUKUMAN DISIPLIN PEGAWAI TERKAIT KEKURANGAN JAM KERJA_Rev.pdf
+  * JUMLAH KEKURANGAN JAM KERJA BULANAN Tahun 2025
+---------------------------------------- LINKS
+  -> [] https://docs.google.com/folderview?id=1t30kPmNoWECrU2V11xEfgcBVfMehIa46
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu
+TITLE: SPBU - Kelengkapan Pembuatan KARIS/KARSU
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Kelengkapan Pembuatan KARIS/KARSU
+  * B-197 Pembuatan Karis Karsu di Aplikasi My ASN (1).pdf
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-kenaikan-pangkat
+TITLE: SPBU - Kelengkapan Kenaikan Pangkat
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Kelengkapan Kenaikan Pangkat
+  * Syarat Kenaikan Pangkat Pilihan
+  * Syarat KP Pilihan.pdf
+  * Syarat Kenaikan Pangkat Reguler
+  * Syarat KP Reguler.pdf
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling
+TITLE: SPBU - Konseling
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Konseling
+  * Flyer
+  * SK Konseling
+  * Tim pelayanan konseling pegawai BPS Nunukan.pdf
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/layanan-kepegawaian/usul-gelar
+TITLE: SPBU - Usul Gelar
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Usul Gelar
+  * Alur Pengajuan Usul Gelar PNS.pdf
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/struktur-organisasi-dan-statistik-kepegawaian
+TITLE: SPBU - Struktur Organisasi dan Statistik Kepegawaian
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Struktur Organisasi dan Statistik Kepegawaian
+  * Struktur Organisasi BPS Nunukan.pdf
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/sapa-360
+TITLE: SPBU - SAPA "360"
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * SAPA "360"
+  * Fitur ini dibuat oleh Febrian Hidayatullah - 2025
+  * SAPA'360 (Sistem Aspirasi Penilaian Pegawai 360 Derajat) merupakan pengembangan dari inovasi sebelumnya, yaitu StepApp. Sistem ini digunakan untuk menilai pegawai di BPS Kabupaten Nunukan secara menyeluruh dan berbasis pada nilai-nilai BerAKHLAK. Penilaian dilakukan secara anonim antarpegawai dengan menggunakan skala Likert 1–5.
+  * Penilaian pegawai teladan di BPS Nunukan mempertimbangkan tiga aspek utama, yaitu nilai SKP, kedisiplinan, dan hasil penilaian SAPA'360 (BerAKHLAK, kerja sama, dan penampilan) dimana nilai kerja sama diambil dari nilai harmonis pada nilai BerAKHLAK. SAPA'360 bertujuan membangun budaya kerja yang positif, adil, dan apresiatif di lingkungan BPS Kabupaten Nunukan.
+  * Indikator Penilaian
+  * Link Penilaian Pegawai
+  * Sertifikat
+  * Lembar Kerja
+  * Video Tutorial
+---------------------------------------- LINKS
+  -> [] /view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian
+  -> [Indikator Penilaian] /view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian
+  -> [Link Penilaian Pegawai] /view/spbu-6504/kepegawaian/sapa-360/link-penilaian-pegawai
+  -> [] /view/spbu-6504/kepegawaian/sapa-360/sertifikat
+  -> [Sertifikat] /view/spbu-6504/kepegawaian/sapa-360/sertifikat
+  -> [] /view/spbu-6504/kepegawaian/sapa-360/lembar-kerja
+  -> [Lembar Kerja] /view/spbu-6504/kepegawaian/sapa-360/lembar-kerja
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian
+TITLE: SPBU - Indikator Penilaian
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * SAPA "360"
+  * Fitur ini dibuat oleh Febrian Hidayatullah - 2025
+  * Indikator Penilaian Pegawai Teladan Berbasis Nilai BerAKHLAK
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/sapa-360/sertifikat
+TITLE: SPBU - Sertifikat
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * SAPA "360"
+  * Fitur ini dibuat oleh Febrian Hidayatullah - 2025
+  * Sertifikat
+  * Silahkan klik tombol di bawah untuk mengunduh sertifikat
+  * masih belum tersedia
+---------------------------------------- LINKS
+  -> [] https://drive.google.com/uc?export=download&id=1HWALc5xiZIBNDq60cPGBnZMZPTTN4SMM
+  -> [] https://drive.google.com/uc?export=download&id=1YeY7nDD3De4JjHxgqQuIl86RrG2ONhha
+  -> [] https://drive.google.com/uc?export=download&id=1GFEnZTjtedhwSn2B7W_tqdX2NTDV0VMw
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/sapa-360/lembar-kerja
+TITLE: SPBU - Lembar Kerja
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * SAPA "360"
+  * Fitur ini dibuat oleh Febrian Hidayatullah - 2025
+  * Lembar Kerja
+---------------------------------------- LINKS
+  -> [] https://drive.google.com/open?id=1lMRFCht41HEz3OWPhFDbF3GsTXPXmdZMUo35unFCaQs
+====================================================================================================
+URL: /view/spbu-6504/kepegawaian/sapa-360/link-penilaian-pegawai
+TITLE: SPBU - Link Penilaian Pegawai
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * SAPA "360"
+  * Fitur ini dibuat oleh Febrian Hidayatullah - 2025
+  * Link Penilaian Pegawai
+  * Mohon kesediaan Bapak/Ibu untuk mengisi penilaian Pegawai Teladan melalui tautan berikut. Penilaian yang perlu diisi meliputi 3 kategori, yaitu:
+  * Penilaian Pegawai ASN Teladan Triwulanan
+  * Petugas PST Terbaik Triwulanan
+  * Pegawai PPPK Teladan Triwulanan
+  * Atas perhatian dan partisipasinya, kami ucapkan terima kasih.
+  * Pegawai ASN Teladan
+  * Petugas PST Terbaik
+  * Pegawai PPPK Teladan
+---------------------------------------- LINKS
+  -> [] https://forms.gle/SNRB7w2k36KJsRTw8
+  -> [Pegawai ASN Teladan] https://forms.gle/SNRB7w2k36KJsRTw8
+  -> [] https://forms.gle/VVeouZJqBJoug7Jy5
+  -> [Petugas PST Terbaik] https://forms.gle/VVeouZJqBJoug7Jy5
+  -> [] https://forms.gle/7v2JpMBLbVpjuZR59
+  -> [Pegawai PPPK Teladan] https://forms.gle/7v2JpMBLbVpjuZR59
+====================================================================================================
+URL: /view/spbu-6504/keuangan-dan-anggaran
+TITLE: SPBU - Keuangan dan Anggaran
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Keuangan dan Anggaran
+  * Pedoman Administrasi Keuangan
+  * Halaman ini memuat pedoman resmi terkait tata kelola administrasi keuangan di BPS Kabupaten Nunukan.
+  * Kartu Kendali SPM
+  * Dokumen internal yang digunakan untuk memonitor dan mengendalikan proses pengumpulan serta kelengkapan SPM
+  * SBM-SHKS
+  * Informasi mengenai SBM (Standar Biaya Masukan) dan SHKS (Satuan Harga Kegiatan Statistik) yang digunakan dalam perencanaan dan pelaksanaan kegiatan statistik di BPS Kabupaten Nunukan
+  * DIPA/POK
+  * Digitalisasi SPM
+  * Informasi tentang sistem digitalisasi Surat Perintah Membayar (SPM) yang diterapkan di BPS Kabupaten Nunukan
+  * Website Keuangan/Anggaran
+  * Halaman ini menyediakan tautan dan informasi seputar sistem pengelolaan keuangan dan anggaran yang digunakan oleh BPS Kabupaten Nunukan
+  * SPI
+  * Informasi terkait pelaksanaan Survei Penilaian Integritas (SPI) di lingkungan BPS Kabupaten Nunukan. SPI bertujuan mengukur persepsi integritas dan risiko korupsi dalam penyelenggaraan layanan publik
+  * E-Monev Bappenas
+  * Halaman ini menautkan ke sistem E-Monev Bappenas yang digunakan untuk monitoring dan evaluasi pelaksanaan program/kegiatan yang didanai APBN
+---------------------------------------- LINKS
+  -> [Pedoman Administrasi Keuangan] https://drive.google.com/drive/folders/13or-wbduoZ9zGYm3vlkKUm_FYurdYL5W?usp=drive_link
+  -> [Kartu Kendali SPM] https://drive.google.com/drive/folders/1DQH3J9RcqHgS2RyYOCP8fJxp_Ey9tlpZ?usp=drive_link
+  -> [SBM-SHKS] https://drive.google.com/drive/folders/1jZRYRa_6ud2mwvBiHDO8Nl89poNj-enS?usp=drive_link
+  -> [DIPA/POK] https://drive.google.com/drive/folders/1s7ckoGHaN98_9L_OeZrLA6pmVV02nCZc?usp=drive_link
+  -> [Digitalisasi SPM] https://docs.google.com/document/d/12bbR2RwrMi5kPfUhnjYRUd2JXVgfcBGI/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Website Keuangan/Anggaran] https://drive.google.com/drive/folders/1JcqJzabXu1cmbvIki7cGtWlJOo5cTsvp?usp=drive_link
+  -> [SPI] https://drive.google.com/drive/folders/1PVzVhxG3hA2sXBL6olG0bOVDuyJxnLr_?usp=drive_link
+  -> [E-Monev Bappenas] https://drive.google.com/drive/folders/1juZQ_4feflY9JdA9X8Zaz0OGOAk0Ty_u?usp=drive_link
+====================================================================================================
+URL: /view/spbu-6504/kearsipan
+TITLE: SPBU - Kearsipan
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Kearsipan
+  * Penomoran
+  * Halaman ini memuat sistem dan pedoman penomoran surat dinas di BPS Kabupaten Nunukan
+  * Tata Naskah Dinas
+  * Tata Naskah Dinas yang digunakan dalam penyusunan surat-menyurat resmi di BPS Kabupaten Nunukan. Tata naskah ini mengatur format, bahasa, dan struktur surat agar sesuai dengan ketentuan instansi pemerintah.
+  * SK KPA
+  * Halaman ini memuat Salinan Surat Keputusan (SK) penunjukan Kuasa Pengguna Anggaran di BPS Kabupaten Nunukan. SK ini menjadi dasar pelaksanaan tanggung jawab pengelolaan anggaran oleh pejabat yang ditunjuk.
+  * SK Kepala
+  * Kumpulan SK (Surat Keputusan) yang ditetapkan oleh Kepala BPS Kabupaten Nunukan. SK ini mencakup berbagai keputusan internal terkait organisasi, kepegawaian, dan operasional.
+  * Surat Masuk
+  * Halaman ini mendokumentasikan surat masuk resmi yang diterima oleh BPS Kabupaten Nunukan. Pencatatan surat masuk dilakukan secara sistematis sebagai bagian dari pengelolaan arsip dan tindak lanjut kegiatan.
+  * Srikandi
+  * Halaman ini menginformasikan penggunaan aplikasi Srikandi (Sistem Informasi Kearsipan Dinamis Terintegrasi) di BPS Kabupaten Nunukan. Aplikasi ini digunakan untuk mengelola surat menyurat dan arsip elektronik secara digital dan efisien.
+---------------------------------------- LINKS
+  -> [Penomoran] https://docs.google.com/document/d/1ue93Q0Lh_5DT0C_ACbEWpBeIrekeRltd/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Tata Naskah Dinas] https://docs.google.com/spreadsheets/d/1YtRVh0DVxPxssoo42HaHpDJkO6EJko6X/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [SK KPA] https://drive.google.com/drive/folders/18Lp3E-Zv58K-deallbCpX8DLLAeOrgNm?usp=drive_link
+  -> [SK Kepala] https://drive.google.com/drive/folders/1T4Z0RM8MNFZp1pRPAP_BRacU6WED1dX7?usp=drive_link
+  -> [Surat Masuk] https://docs.google.com/document/d/1dngStS7Z8TNygEkNrexPECn4GTqVX1X2/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Srikandi] https://drive.google.com/drive/folders/1NIcIOkp95LnlwumxHKssn3y9b4V_j9wB?usp=drive_link
+====================================================================================================
+URL: /view/spbu-6504/kearsipan/format-dokumen
+TITLE: SPBU - Format Dokumen
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Format Dokumen
+  * Surat Dinas Daerah Internal BPS
+  * Surat Dinas Daerah Eksternal BPS
+  * Surat Tugas Daerah
+  * Undangan Internal/Eksternal Daerah
+  * Memorandum
+  * Nota Dinas
+  * Surat Pengumuman
+  * Template SK
+  * Template Notula
+  * Template KAK
+---------------------------------------- LINKS
+  -> [Surat Dinas Daerah Internal BPS] https://docs.google.com/document/d/10KfEumJuZhna7rFrYSVrAklsNkNatar4/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Surat Dinas Daerah Eksternal BPS] https://docs.google.com/document/d/1DnAETg8DCuh9YdosA2BzYnmhyL0-DVNr/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Surat Tugas Daerah] https://docs.google.com/document/d/1PD5lyY71bYBHj3aKe3ht8AxzyIknO2Ee/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Undangan Internal/Eksternal Daerah] https://docs.google.com/document/d/1jj0V4qdfnYeR9LKibIJRhH47844xQPbo/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Memorandum] https://docs.google.com/document/d/1fTPqmOphR5aVhnKe57UWndLYWZoWz2Z1/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Nota Dinas] https://docs.google.com/document/d/13fx_XKG9yX7p0kVF9AnRC0z_qxzQGGrM/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Surat Pengumuman] https://docs.google.com/document/d/1GOwWIiV7pzIjFZMqB74zfTduoz7kQ_Ck/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Template SK] https://docs.google.com/document/d/1_X0MRxBMYBpoyiG0J0UVlJK4empeIe2X/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Template Notula] https://docs.google.com/document/d/1hchlkQESk9WanMtkw4j4gxoJDv-I9AqboTak3P23kOQ/edit?usp=drive_link
+  -> [Template KAK] https://drive.google.com/drive/folders/1s_yQCbMjP9uMjlwn96sYDvV_1Xw5a2Ln?usp=drive_link
+====================================================================================================
+URL: /view/spbu-6504/kehumasan
+TITLE: SPBU - Kehumasan
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Kehumasan
+  * Pedoman dan SOP
+  * Halaman ini berisi kumpulan pedoman dan Standar Operasional Prosedur (SOP) yang berlaku di BPS Kabupaten Nunukan. Dokumen ini menjadi acuan dalam pelaksanaan tugas agar berjalan tertib, efisien, dan sesuai standar.
+  * Media Sosial
+  * Halaman ini menampilkan daftar akun resmi media sosial BPS Kabupaten Nunukan. Media sosial digunakan sebagai sarana publikasi data, edukasi statistik, dan interaksi dengan masyarakat.
+  * Matriks Beban Kerja Humas & Protokoler
+  * Halaman ini menyajikan Matriks Beban Kerja untuk bidang Humas dan Protokol (Humpro) di BPS Kabupaten Nunukan. Matriks ini menggambarkan rincian tugas dan frekuensi kegiatan untuk memastikan distribusi kerja yang proporsional.
+  * Digitalisasi
+  * Halaman ini menampilkan berbagai inisiatif digitalisasi proses kerja di BPS Kabupaten Nunukan. Tujuannya adalah untuk meningkatkan efisiensi, transparansi, dan kualitas layanan statistik di era digital.
+---------------------------------------- LINKS
+  -> [Pedoman dan SOP] https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link
+  -> [Media Sosial] https://sites.google.com/view/spbu-6504/kehumasan/media-sosial
+  -> [Matriks Beban Kerja Humas & Protokoler] https://docs.google.com/document/d/1cCfFAHjtg__CS6IzjRyA7FuXaCX8z9PH/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true
+  -> [Digitalisasi] https://drive.google.com/drive/folders/1R88xtIr78LTdKg4dB9JKMuvCtf69i9S_?usp=drive_link
+====================================================================================================
+URL: /view/spbu-6504/kehumasan/pedoman-dan-sop
+TITLE: SPBU - Pedoman dan SOP
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Pedoman dan SOP
+  * Buku Pedoman Pengelolaan Media Sosial BPS
+  * SOP
+---------------------------------------- LINKS
+  -> [Buku Pedoman Pengelolaan Media Sosial BPS] http://s.bps.go.id/BukuMedsosBPS
+  -> [SOP] https://drive.google.com/drive/folders/10SdR3MfB2EiNCKOfkrr1RyiOUfFqMo34
+====================================================================================================
+URL: /view/spbu-6504/kehumasan/media-sosial
+TITLE: SPBU - Media Sosial
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Media Sosial
+  * BPS Kabupaten Nunukan
+  * bpsk ab n unukan
+  * bpskabnunukan
+  * WhatsApp VIRA
+---------------------------------------- LINKS
+  -> [BPS Kabupaten Nunukan] https://www.facebook.com/bpsnunukan
+  -> [bpsk ab n unukan] https://www.instagram.com/bpskabnunukan/
+  -> [bpskabnunukan] https://www.tiktok.com/@bpskabnunukan
+  -> [BPS Kabupaten Nunukan] https://www.youtube.com/@bpskabnunukan?sub_confirmation=1
+  -> [WhatsApp VIRA] https://wa.me/6285117006504
+====================================================================================================
+URL: /view/spbu-6504/hukum-dan-organisasi
+TITLE: SPBU - Hukum dan Organisasi
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Hukum dan Organisasi
+  * Peraturan Kepegawaian
+  * Halaman ini memuat regulasi yang mengatur hak, kewajiban, dan tata kelola kepegawaian di lingkungan BPS. Peraturan ini menjadi dasar dalam pengelolaan sumber daya manusia yang profesional dan berintegritas.
+  * Perpres Nomor 11 Tahun 2024.pdf
+  * Peraturan BKN Nomor 6 Tahun 2022.pdf
+  * Peraturan BPS Nomor 3 2024.pdf
+  * Peraturan BPS Nomor 4 Tahun 2022.PDF
+  * PP Nomor 94 Tahun 2021.pdf
+  * Kepka Nomor 182 Tahun 2024.pdf
+  * Surat Edaran Kepala BKN Nomor 16 Tahun 2023.pdf
+  * Surat Edaran Kepala BPS No 2 Tahun 2024.pdf
+  * Peraturan Keuangan
+  * Halaman ini berisi peraturan yang mengatur pengelolaan anggaran dan keuangan di BPS Kabupaten Nunukan. Dokumen ini menjadi rujukan dalam menjalankan administrasi keuangan yang akuntabel dan sesuai ketentuan.
+  * PMK Nomor 210 Tahun 2022.pdf
+  * PMK Nomor 62 Tahun 2023.pdf
+  * PMK Nomor 119 Tahun 2023.pdf
+  * Perka BPS Nomor 165 Tahun 2024.pdf
+  * Perka BPS Nomor 115 Tahun 2024 .pdf
+  * Peraturan SAKIP
+  * Halaman ini menyediakan peraturan dan pedoman pelaksanaan SAKIP di lingkungan BPS. SAKIP digunakan untuk memastikan pelaksanaan program kerja yang terukur, efektif, dan akuntabel.
+  * Permen Nomor 53 Tahun 2014
+  * Peraturan Kepala BPS Nomor 3 Tahun 2022.pdf
+  * Peraturan Tentang Organisasi BPS
+  * Halaman ini memuat dasar hukum dan struktur organisasi BPS secara nasional maupun di tingkat daerah. Informasi ini menjelaskan tugas, fungsi, dan kedudukan unit kerja dalam pelaksanaan statistik.
+  * Perpres Nomor 86 Tahun 2007.pdf
+  * Peraturan BPS Nomor 7 Tahun 2020
+  * PP Nomor 51 Tahun 1999.pdf
+  * Perka BPS Nomor 5 Tahun 2023.pdf
+  * Kepka Mitra Statistik 2024
+  * Halaman ini berisi Keputusan Kepala BPS yang mengatur pelibatan dan pengelolaan mitra statistik. Dokumen ini menjadi dasar hukum dalam penugasan mitra pada berbagai kegiatan survei dan sensus.
+  * Kepka Mitra Statistik Tahun 2024.pdf
+  * Peraturan Lain
+  * Halaman ini menghimpun berbagai peraturan lain yang relevan dengan pelaksanaan tugas BPS Kabupaten Nunukan. Termasuk di dalamnya adalah regulasi pendukung yang tidak tercakup dalam kategori utama.
+---------------------------------------- LINKS
+  -> [Peraturan Kepegawaian] https://drive.google.com/drive/folders/1v4Yq9ckG00HRshiz0wFeWLQpKJpKgiQB?usp=drive_link
+  -> [Peraturan Keuangan] https://drive.google.com/drive/folders/1DMTnuvOKierlgobwMt-sCeL55S5K6Kd4?usp=drive_link
+  -> [Peraturan SAKIP] https://drive.google.com/drive/folders/1rn2SLfMBGUI6CuwYChFNQ_zIRbsHFzBB?usp=drive_link
+  -> [Peraturan Tentang Organisasi BPS] https://drive.google.com/drive/folders/1a2DjVxBkF07hiNzNHhB37BiVf8ieg9Wl?usp=drive_link
+  -> [Kepka Mitra Statistik 2024] https://drive.google.com/drive/folders/1zeyj6XXJonuWnmgCWQlboZJPdAdVfcZV?usp=drive_link
+  -> [Peraturan Lain] https://drive.google.com/drive/folders/1FepgCmOkR05uhub22LiVG30e6kGZxDJN?usp=drive_link
+====================================================================================================
+URL: /view/spbu-6504/persediaan-dan-bmn
+TITLE: SPBU - Persediaan dan BMN
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Persediaan dan BMN
+  * Fitur ini dibuat oleh Raisa Farihah - 2025
+  * Form Pengambilan Barang Persediaan
+  * Persetujuan Pengambilan Barang Persediaan
+  * Kartu Kendali Barang Persediaan (Update Stock)
+  * 🔒 Arsip BMN dan Persediaan 🔒
+  * Laporan Kondisi Barang
+  * Daftar BMN
+  * Laporan BMN
+  * Laporan Persediaan
+  * STNK dan BPKB
+  * Risalah Lelang
+  * Berita Acara Serah Terima
+  * Sensus BMN 2025
+---------------------------------------- LINKS
+  -> [Form Pengambilan Barang Persediaan] http://s.bps.go.id/PengambiBarangPersediaan6504
+  -> [Persetujuan Pengambilan Barang Persediaan] http://s.bps.go.id/PersetujuanPengambilanBarang6504
+  -> [Kartu Kendali Barang Persediaan (Update Stock)] http://s.bps.go.id/KartuKendaliBarangPersediaan6504
+  -> [Laporan Kondisi Barang] http://s.bps.go.id/LaporanKondisiBarang6504
+  -> [Daftar BMN] http://s.bps.go.id/DaftarBMN6504
+  -> [Laporan BMN] http://s.bps.go.id/LaporanBMN6504
+  -> [Laporan Persediaan] http://s.bps.go.id/LaporanPersediaan6504
+  -> [STNK dan BPKB] http://s.bps.go.id/BPKB_STNK6504
+  -> [Risalah Lelang] http://s.bps.go.id/RisalahLelang6504
+  -> [Berita Acara Serah Terima] http://s.bps.go.id/BAST6504
+  -> [Sensus BMN 2025] http://s.bps.go.id/SensusBMN6504_2025
+====================================================================================================
+URL: /view/spbu-6504/perlengkapan-dan-rumah-tangga
+TITLE: SPBU - Perlengkapan dan Rumah Tangga
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Perlengkapan dan Rumah Tangga
+  * Form Pengembangan Kantor
+  * Halaman ini menyediakan formulir terkait usulan atau kebutuhan pengembangan kantor, baik dari sisi sarana prasarana maupun lingkungan kerja. Form ini digunakan untuk menghimpun masukan dalam rangka peningkatan kualitas layanan dan kenyamanan kerja.
+  * Tentang Pegawai Outsourching
+  * Halaman ini berisi informasi mengenai status, tugas, dan pengelolaan pegawai outsourcing di BPS Kabupaten Nunukan. Pegawai outsourcing membantu mendukung kegiatan operasional non-statistik sesuai dengan ketentuan yang berlaku.
+---------------------------------------- LINKS
+  -> [Form Pengembangan Kantor] https://docs.google.com/forms/d/e/1FAIpQLSeQ6c1BJERMBtWTeN95pMr_ib3df8xb4SnHRoVFCmUPSiXO-Q/viewform
+====================================================================================================
+URL: /view/spbu-6504/perlengkapan-dan-rumah-tangga/tentang-pegawai-outsourching
+TITLE: SPBU - Tentang Pegawai Outsourching
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Tentang Pegawai Outsourcing
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/se2026
+TITLE: SPBU - SENSUS EKONOMI 2026
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * SENSUS EKONOMI 2026
+  * SPREADSHEET SENSUS EKONOMI 2026 BPS KABUPATEN NUNUKAN
+  * SE20266504
+  * SURAT DUKUNGAN SENSUS EKONOMI OLEH K/L/D/I DI KABUPATEN NUNUKAN
+---------------------------------------- LINKS
+  -> [] https://drive.google.com/open?id=10UMaBhRKmiVPX4Hn1SFZR4SCz8RHcE80KXKkj0RWYCM
+  -> [] https://docs.google.com/folderview?id=1aWz4l9qjGDHSOIqVq3-3sDaQcA89PWZ1
+====================================================================================================
+URL: /view/spbu-6504/se2026/bidang-administrasi-dan-hubungan-masyarakat
+TITLE: SPBU - Bidang Administrasi dan  Hubungan Masyarakat
+---------------------------------------- TEXT BLOCKS
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/se2026/bidang-teknis-pendataan-dan-manajemen-lapangan
+TITLE: SPBU - Bidang Teknis Pendataan dan Manajemen Lapangan
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Bidang Teknis Pendataan dan Manajemen Lapangan
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/se2026/bidang-pengolahan-teknologi-informasi-dan-diseminasi
+TITLE: SPBU - Bidang Pengolahan, Teknologi Informasi dan Diseminasi
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Bidang Pengolahan, Teknologi Informasi dan Diseminasi
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/se2026/bidang-analisis-kualitas-data-dan-manajemen-risiko
+TITLE: SPBU - Bidang Analisis, Kualitas Data dan Manajemen Risiko
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Bidang Analisis, Kualitas Data dan Manajemen Risiko
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/masterlink
+TITLE: SPBU - Masterlink
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Masterlink
+  * Website Keuangan
+  * SAKIP
+  * EPSS dan Desa Cantik
+  * Inovasi
+  * Kepegawaian
+  * Kunci Host 4 digit idkantor + 2 digit terakhir idkantor
+---------------------------------------- LINKS
+  -> [] https://spanint.kemenkeu.go.id/spanint/latest/app/
+  -> [] https://sakti.kemenkeu.go.id/
+  -> [] https://monsakti.kemenkeu.go.id/
+  -> [] https://satudja.kemenkeu.go.id/login?q=0e8b2
+  -> [] https://digit.kemenkeu.go.id/oauth2?response_type=code&client_id=3b955a8f5d5d1d584fd31428d9df556d&redirect_uri=https://gaji.kemenkeu.go.id/ws-gaji/oauth2callback&state=12345
+  -> [] https://backoffice.bps.go.id/
+  -> [] https://sites.google.com/view/simbara/home
+  -> [] https://monev.bps.go.id/monevnew/index.php?r=site/login
+  -> [] https://sinergi.web.bps.go.id/
+  -> [] https://esr.menpan.go.id/
+  -> [] https://docs.google.com/spreadsheets/d/1CLWTOAQD_hJvhsmBWXERn_dXwSWeyqBs4cUGzD0hklc/edit
+  -> [] https://docs.google.com/spreadsheets/d/1lg6MZRKfLxEDOTSp8-7aDdsk_564OG1X1NUwFDTJjM4/edit
+  -> [] https://docs.google.com/spreadsheets/d/1VK2JCM8UV763IjLo1VrSivifz7EI3rs83gH2RUQQTBE/edit
+  -> [] https://s.id/raburebi
+  -> [] https://spartan.bpsnunukan.id/
+  -> [] https://lms.bpsnunukan.id/
+  -> [] http://wa.me/6285117006504
+  -> [] https://webapps.bps.go.id/kipapp/#/auth/login
+  -> [] https://sipecut.bps.go.id/
+  -> [] https://sdm.bps.go.id/siimut/web/
+  -> [] https://asndigital.bkn.go.id/
+  -> [] https://jafung.bps.go.id/ukom/site/index
+  -> [] https://us06web.zoom.us/j/4934731789?pwd=2bpLBMN7d6i9GKbzQUEJUWACdUKvEi.1
+====================================================================================================
+URL: /view/spbu-6504/masterlink/database-mitra-2026-dan-yang-terblacklist
+TITLE: SPBU - Database Mitra 2026 dan Yang terblacklist
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Database Mitra 2026 yang tersedia & terblacklist
+  * 🔒 Tabel Mitra Tersedia 🔒
+  * Database Mitra 2026
+---------------------------------------- LINKS
+  -> [] https://drive.google.com/open?id=1s22HyVspQ_yPUjMpg3JWPToveTfZWn7pHdfCqzGmEVk
+====================================================================================================
+URL: /view/spbu-6504/bahan-paparan
+TITLE: SPBU - Bahan Paparan Pimpinan
+---------------------------------------- TEXT BLOCKS
+  * role="main" tabindex="0">
+  * Bahan Paparan
+  * BAHAN PAPARAN DINAMIKA PEMBANGUNAN DI KABUPATEN NUNUKAN TAHUN 2026
+  * DINAMIKA PEMBANGUNAN DI KABUPATEN NUNUKAN TAHUN 2025.pdf
+  * BAHAN PAPARAN KONTRIBUSI TENAGA KERJA TERHADAP PERTUMBUHAN EKONOMI DI KABUPATEN NUNUKAN TAHUN 2025
+  * KONTRIBUSI TENAGA KERJA TERHADAP PERTUMBUHAN EKONOMI KABUPATEN NUNUKAN TAHUN 2025.pdf
+  * BAHAN PAPARAN LANGKAH STRATEGIS PELAKSANAAN SENSUS EKONOMI 2026
+  * BPS KABUPATEN NUNUKAN
+  * LANGKAH STRATEGIS PELAKSANAAN SE2026 BPS KABUPATEN NUNUKAN.pdf
+  * BAHAN PAPARAN PERAN BPS KABUPATEN NUNUKAN DALAM PEMUTAKHIRAN DTSEN
+  * DI KABUPATEN NUNUKAN TAHUN 2026
+  * PERAN BPS KABUPATEN NUNUKAN DALAM PEMUTAKHIRAN DTSEN KABUPATEN NUNUKAN TAHUN 2026.pdf
+  * BAHAN PAPARAN PER KEMBANGAN HARGA BULAN JANUARI 2025 KABUPATEN NUNUKAN
+  * PERKEMBANGAN HARGA BULAN JANUARI 2025 DI KABUPATEN NUNUKAN.pdf
+---------------------------------------- LINKS
+====================================================================================================
+URL: /view/spbu-6504/inovasi
+TITLE: SPBU - Inovasi
+---------------------------------------- TEXT BLOCKS
+---------------------------------------- LINKS

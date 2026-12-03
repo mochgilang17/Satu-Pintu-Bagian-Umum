@@ -1,0 +1,2526 @@
+{
+  "/view/spbu-6504/home": {
+    "url": "/view/spbu-6504/home",
+    "title": "SPBU",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "\"SELAMAT DATANG DI SPBU BPS KABUPATEN NUNUKAN\"",
+        "links": []
+      },
+      {
+        "text": "Daftar Isi Satu Portal Bagian Umum",
+        "links": []
+      },
+      {
+        "text": "1.",
+        "links": []
+      },
+      {
+        "text": "Kepegawaian",
+        "links": [
+          "/view/spbu-6504/kepegawaian"
+        ]
+      },
+      {
+        "text": "1. 1 .",
+        "links": []
+      },
+      {
+        "text": "Data Pegawai",
+        "links": [
+          "/view/spbu-6504/kepegawaian/data-pegawai"
+        ]
+      },
+      {
+        "text": "1.2.",
+        "links": []
+      },
+      {
+        "text": "Struktur Organisasi dan Statistik Kepegawaian",
+        "links": [
+          "/view/spbu-6504/kepegawaian/struktur-organisasi-dan-statistik-kepegawaian"
+        ]
+      },
+      {
+        "text": "1.3.",
+        "links": []
+      },
+      {
+        "text": "Layanan Kepegawaian",
+        "links": [
+          "/view/spbu-6504/kepegawaian/layanan-kepegawaian"
+        ]
+      },
+      {
+        "text": "1.3.1.",
+        "links": []
+      },
+      {
+        "text": "Kelengkapan Kenaikan Pangkat",
+        "links": [
+          "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-kenaikan-pangkat"
+        ]
+      },
+      {
+        "text": "1.3.2.",
+        "links": []
+      },
+      {
+        "text": "Kelengkapan Pembuatan KARIS/KARSU",
+        "links": [
+          "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu"
+        ]
+      },
+      {
+        "text": "1.3. 3 .",
+        "links": []
+      },
+      {
+        "text": "Alur Tugas Belajar",
+        "links": [
+          "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-tugas-belajar"
+        ]
+      },
+      {
+        "text": "1.3. 4 .",
+        "links": []
+      },
+      {
+        "text": "Alur Izin Belajar",
+        "links": [
+          "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-izin-belajar"
+        ]
+      },
+      {
+        "text": "1.3. 5 .",
+        "links": []
+      },
+      {
+        "text": "Usul Gelar",
+        "links": [
+          "/view/spbu-6504/kepegawaian/layanan-kepegawaian/usul-gelar"
+        ]
+      },
+      {
+        "text": "1.3.6.",
+        "links": []
+      },
+      {
+        "text": "Konseling",
+        "links": [
+          "/view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling"
+        ]
+      },
+      {
+        "text": "1.3.7.",
+        "links": []
+      },
+      {
+        "text": "Disiplin Pegawai",
+        "links": [
+          "/view/spbu-6504/kepegawaian/layanan-kepegawaian/disiplin-kepegawaian"
+        ]
+      },
+      {
+        "text": "1.4.",
+        "links": []
+      },
+      {
+        "text": "Matriks Beban Kerja 2026",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1QJx_CAmvKGEMxLyZ6pDzYHUw1OKSLc29K3yX8t4ZIKE/edit?usp=sharing"
+        ]
+      },
+      {
+        "text": "1. 5 .",
+        "links": []
+      },
+      {
+        "text": "SAPA \"360\"",
+        "links": [
+          "/view/spbu-6504/kepegawaian/sapa-360"
+        ]
+      },
+      {
+        "text": "2. Keuangan & Anggaran",
+        "links": [
+          "/view/spbu-6504/keuangan-dan-anggaran"
+        ]
+      },
+      {
+        "text": "2.1.",
+        "links": []
+      },
+      {
+        "text": "Pedoman Administrasi Keuangan 🔒",
+        "links": [
+          "https://drive.google.com/drive/u/0/folders/1jz6RwviYd0C2TQA1UeeLEgrSYzgklGdE"
+        ]
+      },
+      {
+        "text": "2.2.",
+        "links": []
+      },
+      {
+        "text": "Kartu Kendali SPM 🔒",
+        "links": [
+          "https://drive.google.com/drive/folders/1CgEJEe6kyq7dRcPgnIOHoA4u95hTYbiR?usp=drive_link"
+        ]
+      },
+      {
+        "text": "2.3",
+        "links": []
+      },
+      {
+        "text": "SBM, SHKS 🔒",
+        "links": [
+          "https://drive.google.com/drive/folders/1jZRYRa_6ud2mwvBiHDO8Nl89poNj-enS?usp=drive_link"
+        ]
+      },
+      {
+        "text": "2.4",
+        "links": []
+      },
+      {
+        "text": "DIPA/POK 🔒",
+        "links": [
+          "https://drive.google.com/drive/folders/1mPU_sE69prW6Zcn55hf7aduO78B_lOtX?usp=drive_link"
+        ]
+      },
+      {
+        "text": "2.5",
+        "links": []
+      },
+      {
+        "text": "Digilasisasi SPM 2026",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1rjtahHWeXPN3b2Sj7A5woYL4KihivWch7y3gWw8LGzk/edit?usp=sharing"
+        ]
+      },
+      {
+        "text": "2. 6",
+        "links": []
+      },
+      {
+        "text": "SPI 🔒",
+        "links": [
+          "https://drive.google.com/drive/folders/1wONBGnU9RuXlwXngV5Ec7vBXLnT__gFM?usp=drive_link"
+        ]
+      },
+      {
+        "text": "2. 6",
+        "links": []
+      },
+      {
+        "text": "E Monev Bappenas",
+        "links": [
+          "https://drive.google.com/drive/folders/1juZQ_4feflY9JdA9X8Zaz0OGOAk0Ty_u?usp=drive_link"
+        ]
+      },
+      {
+        "text": "3.",
+        "links": []
+      },
+      {
+        "text": "Kearsipan",
+        "links": [
+          "/view/spbu-6504/kearsipan"
+        ]
+      },
+      {
+        "text": "3.1",
+        "links": []
+      },
+      {
+        "text": "Penomoran 2026",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1In25InaRXWDYqGzWt0wBZolN5VYYgEHC/edit?gid=1111151683#gid=1111151683"
+        ]
+      },
+      {
+        "text": "3.2",
+        "links": []
+      },
+      {
+        "text": "Tata Naskah Dinas",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1YtRVh0DVxPxssoo42HaHpDJkO6EJko6X/edit?usp=drive_link&ouid=117559563068110387151&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "3.3",
+        "links": []
+      },
+      {
+        "text": "SK KPA",
+        "links": [
+          "https://drive.google.com/drive/folders/18Lp3E-Zv58K-deallbCpX8DLLAeOrgNm?usp=drive_link"
+        ]
+      },
+      {
+        "text": "3.4",
+        "links": []
+      },
+      {
+        "text": "SK Kepala",
+        "links": [
+          "https://drive.google.com/drive/folders/1T4Z0RM8MNFZp1pRPAP_BRacU6WED1dX7?usp=drive_link"
+        ]
+      },
+      {
+        "text": "3.5",
+        "links": []
+      },
+      {
+        "text": "Surat Masuk 🔒",
+        "links": [
+          "https://drive.google.com/drive/folders/1nsrx4fUZDyQzi_bFxzv9dGjPcl2GJ_8u?usp=drive_link"
+        ]
+      },
+      {
+        "text": "3.6",
+        "links": []
+      },
+      {
+        "text": "Srikandi",
+        "links": [
+          "https://srikandi.arsip.go.id/auth/login"
+        ]
+      },
+      {
+        "text": "4.",
+        "links": []
+      },
+      {
+        "text": "Kehumasan",
+        "links": [
+          "/view/spbu-6504/kehumasan"
+        ]
+      },
+      {
+        "text": "4.1",
+        "links": []
+      },
+      {
+        "text": "Pedoman dan SOP",
+        "links": [
+          "https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link"
+        ]
+      },
+      {
+        "text": "4.2",
+        "links": []
+      },
+      {
+        "text": "Media Sosial",
+        "links": [
+          "https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link"
+        ]
+      },
+      {
+        "text": "4. 3",
+        "links": []
+      },
+      {
+        "text": "Matriks Beban Kerja HumPro",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1HpzcpW5-2KJN-oxNfg8FoMFi2xPe3dcAsVknXjyJEfI/edit?usp=sharing"
+        ]
+      },
+      {
+        "text": "4.4",
+        "links": []
+      },
+      {
+        "text": "Digitalisasi",
+        "links": [
+          "https://drive.google.com/drive/folders/1kObvNw2jBnIUHp2W7uJ6DEZHc6WRfXx5?usp=drive_link"
+        ]
+      },
+      {
+        "text": "5.",
+        "links": []
+      },
+      {
+        "text": "Hukum dan Organisasi",
+        "links": [
+          "/view/spbu-6504/hukum-dan-organisasi"
+        ]
+      },
+      {
+        "text": "5.1",
+        "links": []
+      },
+      {
+        "text": "Peraturan Kepegawaian",
+        "links": [
+          "https://drive.google.com/drive/folders/1v4Yq9ckG00HRshiz0wFeWLQpKJpKgiQB?usp=drive_link"
+        ]
+      },
+      {
+        "text": "5.2",
+        "links": []
+      },
+      {
+        "text": "Peraturan Keuangan",
+        "links": [
+          "https://drive.google.com/drive/folders/1DMTnuvOKierlgobwMt-sCeL55S5K6Kd4?usp=drive_link"
+        ]
+      },
+      {
+        "text": "5.3",
+        "links": []
+      },
+      {
+        "text": "Peraturan S AKIP",
+        "links": [
+          "https://drive.google.com/drive/folders/1rn2SLfMBGUI6CuwYChFNQ_zIRbsHFzBB?usp=drive_link"
+        ]
+      },
+      {
+        "text": "5.4",
+        "links": []
+      },
+      {
+        "text": "Peraturan Tentang Organisasi BPS",
+        "links": [
+          "https://drive.google.com/drive/folders/1a2DjVxBkF07hiNzNHhB37BiVf8ieg9Wl?usp=drive_link"
+        ]
+      },
+      {
+        "text": "5.5",
+        "links": []
+      },
+      {
+        "text": "Kapka Mitra Statistik",
+        "links": [
+          "https://drive.google.com/drive/folders/1zeyj6XXJonuWnmgCWQlboZJPdAdVfcZV?usp=drive_link"
+        ]
+      },
+      {
+        "text": "5.6",
+        "links": []
+      },
+      {
+        "text": "Peraturan Lain",
+        "links": [
+          "https://drive.google.com/drive/folders/1FepgCmOkR05uhub22LiVG30e6kGZxDJN?usp=drive_link"
+        ]
+      },
+      {
+        "text": "6.",
+        "links": []
+      },
+      {
+        "text": "Persediaan dan BMN",
+        "links": [
+          "/view/spbu-6504/persediaan-dan-bmn"
+        ]
+      },
+      {
+        "text": "7.",
+        "links": []
+      },
+      {
+        "text": "Perlengkapan dan Rumah Tangga",
+        "links": [
+          "/view/spbu-6504/perlengkapan-dan-rumah-tangga"
+        ]
+      },
+      {
+        "text": "7.1",
+        "links": []
+      },
+      {
+        "text": "Form Saran Pengembangan Kantor",
+        "links": [
+          "https://docs.google.com/forms/d/e/1FAIpQLSeQ6c1BJERMBtWTeN95pMr_ib3df8xb4SnHRoVFCmUPSiXO-Q/viewform"
+        ]
+      },
+      {
+        "text": "7.2 Tentang Pegawai Outsourcing",
+        "links": []
+      },
+      {
+        "text": "7.2.1",
+        "links": []
+      },
+      {
+        "text": "Laporan Penyedia",
+        "links": [
+          "https://drive.google.com/drive/folders/1uuonRv67PRFJBH6eUkiKFMalLiFFHdxW?usp=drive_link"
+        ]
+      },
+      {
+        "text": "7.2.1",
+        "links": []
+      },
+      {
+        "text": "Database Pegawai",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1nrCRdfQnosgluPnsi4_5CBCU8zIfNDQKW6k-GWcH3po/edit?gid=0#gid=0"
+        ]
+      },
+      {
+        "text": "7.2.3",
+        "links": []
+      },
+      {
+        "text": "Jadwal Satpam",
+        "links": [
+          "https://drive.google.com/drive/folders/1hVS8eSSiGxw6rriIUU99OpWGKidPTLJS?usp=drive_link"
+        ]
+      },
+      {
+        "text": "8.",
+        "links": []
+      },
+      {
+        "text": "Masterlink",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1qPbJ6K3ME9mSrPmfuuaxC8mLTBuk4Huy/edit?usp=drive_link&ouid=117559563068110387151&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "VISI BPS",
+        "links": []
+      },
+      {
+        "text": "“Lembaga statistik yang independen, terpercaya, dan berperan aktif dalam mendukung perumusan kebijakan berbasis data bersama Indonesia Maju menuju Indonesia Emas”",
+        "links": []
+      },
+      {
+        "text": "MISI BPS",
+        "links": []
+      },
+      {
+        "text": "Menyediakan statistik berkualitas yang berstandar nasional dan internasional untuk mendukung perumusan kebijakan yang efektif",
+        "links": []
+      },
+      {
+        "text": "Membina dan mengoordinasikan Kementerian/Lembaga, Pemerintah Daerah, dan instansi lainnya melalui Sistem Statistik Nasional yang berkesinambungan",
+        "links": []
+      },
+      {
+        "text": "Mewujudkan pelayanan prima di bidang statistik guna mendukung terciptanya Sistem Statistik Nasional yang andal, dan",
+        "links": []
+      },
+      {
+        "text": "Membangun sumber daya manusia yang unggul dan adaptif, berlandaskan nilai profesionalisme, integritas, dan amanah.",
+        "links": []
+      },
+      {
+        "text": "Tutorial SPBU",
+        "links": []
+      },
+      {
+        "text": "Testimoni SPBU",
+        "links": []
+      },
+      {
+        "text": "SK TIM",
+        "links": []
+      },
+      {
+        "text": "SK Tim Aksi Perubahan.pdf",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "/view/spbu-6504/kepegawaian",
+        "text": "Kepegawaian"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/data-pegawai",
+        "text": "Data Pegawai"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/struktur-organisasi-dan-statistik-kepegawaian",
+        "text": "Struktur Organisasi dan Statistik Kepegawaian"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian",
+        "text": "Layanan Kepegawaian"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-kenaikan-pangkat",
+        "text": "Kelengkapan Kenaikan Pangkat"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu",
+        "text": "Kelengkapan Pembuatan KARIS/KARSU"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-tugas-belajar",
+        "text": "Alur Tugas Belajar"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-izin-belajar",
+        "text": "Alur Izin Belajar"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/usul-gelar",
+        "text": "Usul Gelar"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling",
+        "text": "Konseling"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/disiplin-kepegawaian",
+        "text": "Disiplin Pegawai"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1QJx_CAmvKGEMxLyZ6pDzYHUw1OKSLc29K3yX8t4ZIKE/edit?usp=sharing",
+        "text": "Matriks Beban Kerja 2026"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/sapa-360",
+        "text": "SAPA \"360\""
+      },
+      {
+        "href": "/view/spbu-6504/keuangan-dan-anggaran",
+        "text": "2. Keuangan & Anggaran"
+      },
+      {
+        "href": "https://drive.google.com/drive/u/0/folders/1jz6RwviYd0C2TQA1UeeLEgrSYzgklGdE",
+        "text": "Pedoman Administrasi Keuangan"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1CgEJEe6kyq7dRcPgnIOHoA4u95hTYbiR?usp=drive_link",
+        "text": "Kartu Kendali SPM"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1jZRYRa_6ud2mwvBiHDO8Nl89poNj-enS?usp=drive_link",
+        "text": "SBM, SHKS"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1mPU_sE69prW6Zcn55hf7aduO78B_lOtX?usp=drive_link",
+        "text": "DIPA/POK"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1rjtahHWeXPN3b2Sj7A5woYL4KihivWch7y3gWw8LGzk/edit?usp=sharing",
+        "text": "Digilasisasi SPM 2026"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1wONBGnU9RuXlwXngV5Ec7vBXLnT__gFM?usp=drive_link",
+        "text": "SPI"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1juZQ_4feflY9JdA9X8Zaz0OGOAk0Ty_u?usp=drive_link",
+        "text": "E Monev Bappenas"
+      },
+      {
+        "href": "/view/spbu-6504/kearsipan",
+        "text": "Kearsipan"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1In25InaRXWDYqGzWt0wBZolN5VYYgEHC/edit?gid=1111151683#gid=1111151683",
+        "text": "Penomoran 2026"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1YtRVh0DVxPxssoo42HaHpDJkO6EJko6X/edit?usp=drive_link&ouid=117559563068110387151&rtpof=true&sd=true",
+        "text": "Tata Naskah Dinas"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/18Lp3E-Zv58K-deallbCpX8DLLAeOrgNm?usp=drive_link",
+        "text": "SK KPA"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1T4Z0RM8MNFZp1pRPAP_BRacU6WED1dX7?usp=drive_link",
+        "text": "SK Kepala"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1nsrx4fUZDyQzi_bFxzv9dGjPcl2GJ_8u?usp=drive_link",
+        "text": "Surat Masuk"
+      },
+      {
+        "href": "https://srikandi.arsip.go.id/auth/login",
+        "text": "Srikandi"
+      },
+      {
+        "href": "/view/spbu-6504/kehumasan",
+        "text": "Kehumasan"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link",
+        "text": "Pedoman dan SOP"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link",
+        "text": "Media Sosial"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1HpzcpW5-2KJN-oxNfg8FoMFi2xPe3dcAsVknXjyJEfI/edit?usp=sharing",
+        "text": "Matriks Beban Kerja HumPro"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1kObvNw2jBnIUHp2W7uJ6DEZHc6WRfXx5?usp=drive_link",
+        "text": "Digitalisasi"
+      },
+      {
+        "href": "/view/spbu-6504/hukum-dan-organisasi",
+        "text": "Hukum dan Organisasi"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1v4Yq9ckG00HRshiz0wFeWLQpKJpKgiQB?usp=drive_link",
+        "text": "Peraturan Kepegawaian"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1DMTnuvOKierlgobwMt-sCeL55S5K6Kd4?usp=drive_link",
+        "text": "Peraturan Keuangan"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1rn2SLfMBGUI6CuwYChFNQ_zIRbsHFzBB?usp=drive_link",
+        "text": "Peraturan S AKIP"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1a2DjVxBkF07hiNzNHhB37BiVf8ieg9Wl?usp=drive_link",
+        "text": "Peraturan Tentang Organisasi BPS"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1zeyj6XXJonuWnmgCWQlboZJPdAdVfcZV?usp=drive_link",
+        "text": "Kapka Mitra Statistik"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1FepgCmOkR05uhub22LiVG30e6kGZxDJN?usp=drive_link",
+        "text": "Peraturan Lain"
+      },
+      {
+        "href": "/view/spbu-6504/persediaan-dan-bmn",
+        "text": "Persediaan dan BMN"
+      },
+      {
+        "href": "/view/spbu-6504/perlengkapan-dan-rumah-tangga",
+        "text": "Perlengkapan dan Rumah Tangga"
+      },
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSeQ6c1BJERMBtWTeN95pMr_ib3df8xb4SnHRoVFCmUPSiXO-Q/viewform",
+        "text": "Form Saran Pengembangan Kantor"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1uuonRv67PRFJBH6eUkiKFMalLiFFHdxW?usp=drive_link",
+        "text": "Laporan Penyedia"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1nrCRdfQnosgluPnsi4_5CBCU8zIfNDQKW6k-GWcH3po/edit?gid=0#gid=0",
+        "text": "Database Pegawai"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1hVS8eSSiGxw6rriIUU99OpWGKidPTLJS?usp=drive_link",
+        "text": "Jadwal Satpam"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1qPbJ6K3ME9mSrPmfuuaxC8mLTBuk4Huy/edit?usp=drive_link&ouid=117559563068110387151&rtpof=true&sd=true",
+        "text": "Masterlink"
+      }
+    ]
+  },
+  "/view/spbu-6504/kepegawaian": {
+    "url": "/view/spbu-6504/kepegawaian",
+    "title": "SPBU - Kepegawaian",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Kepegawaian",
+        "links": []
+      },
+      {
+        "text": "Struktur Organisasi dan Statistik Kepegawaian",
+        "links": []
+      },
+      {
+        "text": "Database Pegawai",
+        "links": []
+      },
+      {
+        "text": "Layanan Pegawai",
+        "links": []
+      },
+      {
+        "text": "Matriks Beban Kerja",
+        "links": []
+      },
+      {
+        "text": "Struktur Organisasi dan Statistik Kepegawaian",
+        "links": [
+          "https://drive.google.com/file/d/1J9xLNvkpKuNhsJUAuBjZOxpk63cICF1t/view?usp=sharing"
+        ]
+      },
+      {
+        "text": "Halaman ini menyajikan struktur organisasi BPS Kabupaten Nunukan secara lengkap, mulai dari unit kerja hingga jabatan fungsional.",
+        "links": []
+      },
+      {
+        "text": "Database Pegawai",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1iIuKSCZWhRLWQGRRYhMazbXlwnIMY_yC/edit?usp=sharing&ouid=117559563068110387151&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Halaman ini menampilkan database pegawai BPS Kabupaten Nunukan, termasuk informasi nama, jabatan, dan unit kerja masing-masing pegawai.",
+        "links": []
+      },
+      {
+        "text": "Layanan Pegawai",
+        "links": []
+      },
+      {
+        "text": "Menyediakan informasi terkait berbagai layanan kepegawaian bagi pegawai BPS Kabupaten Nunukan, seperti kenaikan pangkat, cuti, dan mutasi",
+        "links": []
+      },
+      {
+        "text": "Matriks Beban Kerja",
+        "links": [
+          "https://drive.google.com/drive/folders/1YrrKYk8gCDp_kqSydJrNpwDW49hwaxbG?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Matriks Beban Kerja pegawai BPS Kabupaten Nunukan yang menggambarkan rincian tugas dan volume pekerjaan masing-masing pegawai",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://drive.google.com/file/d/1J9xLNvkpKuNhsJUAuBjZOxpk63cICF1t/view?usp=sharing",
+        "text": "Struktur Organisasi dan Statistik Kepegawaian"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1iIuKSCZWhRLWQGRRYhMazbXlwnIMY_yC/edit?usp=sharing&ouid=117559563068110387151&rtpof=true&sd=true",
+        "text": "Database Pegawai"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1YrrKYk8gCDp_kqSydJrNpwDW49hwaxbG?usp=drive_link",
+        "text": "Matriks Beban Kerja"
+      }
+    ]
+  },
+  "/view/spbu-6504/kepegawaian/data-pegawai": {
+    "url": "/view/spbu-6504/kepegawaian/data-pegawai",
+    "title": "SPBU - Data Pegawai",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Data Pegawai",
+        "links": []
+      },
+      {
+        "text": "Daftar Pegawai_20250608142419.xlsx",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/layanan-kepegawaian": {
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian",
+    "title": "SPBU - Layanan Kepegawaian",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Layanan Kepegawaian",
+        "links": []
+      },
+      {
+        "text": "Karir Kepegawaian",
+        "links": []
+      },
+      {
+        "text": "Kelengkapan Kenaikan Pangkat",
+        "links": []
+      },
+      {
+        "text": "Alur Tugas Belajar",
+        "links": []
+      },
+      {
+        "text": "Alur Izin Belajar",
+        "links": []
+      },
+      {
+        "text": "Usul Gelar",
+        "links": []
+      },
+      {
+        "text": "Disiplin Kepegawaian",
+        "links": []
+      },
+      {
+        "text": "Layanan Konseling",
+        "links": []
+      },
+      {
+        "text": "Kelengkapan Pembuatan Karis/ Karisu",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling",
+        "text": "Layanan Konseling"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu",
+        "text": "Kelengkapan Pembuatan Karis/ Karisu"
+      }
+    ]
+  },
+  "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-tugas-belajar": {
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-tugas-belajar",
+    "title": "SPBU - Alur Tugas Belajar",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Alur Tugas Belajar",
+        "links": []
+      },
+      {
+        "text": "ALUR PENGAJUAN TUGAS BELAJAR ASN BPS.pdf",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-izin-belajar": {
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-izin-belajar",
+    "title": "SPBU - Alur Izin Belajar",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Alur Izin Belajar",
+        "links": []
+      },
+      {
+        "text": "Alur Izin Belajar",
+        "links": []
+      },
+      {
+        "text": "ALUR PENGAJUAN IZIN BELAJAR ASN.pdf",
+        "links": []
+      },
+      {
+        "text": "Flowchart",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/layanan-kepegawaian/disiplin-kepegawaian": {
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/disiplin-kepegawaian",
+    "title": "SPBU - Disiplin Kepegawaian",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Disiplin Kepegawaian",
+        "links": []
+      },
+      {
+        "text": "HUKUMAN DISIPLIN PEGAWAI TERKAIT KEKURANGAN JAM KERJA_Rev.pdf",
+        "links": []
+      },
+      {
+        "text": "JUMLAH KEKURANGAN JAM KERJA BULANAN Tahun 2025",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://docs.google.com/folderview?id=1t30kPmNoWECrU2V11xEfgcBVfMehIa46",
+        "text": ""
+      }
+    ]
+  },
+  "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu": {
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu",
+    "title": "SPBU - Kelengkapan Pembuatan KARIS/KARSU",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Kelengkapan Pembuatan KARIS/KARSU",
+        "links": []
+      },
+      {
+        "text": "B-197 Pembuatan Karis Karsu di Aplikasi My ASN (1).pdf",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-kenaikan-pangkat": {
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-kenaikan-pangkat",
+    "title": "SPBU - Kelengkapan Kenaikan Pangkat",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Kelengkapan Kenaikan Pangkat",
+        "links": []
+      },
+      {
+        "text": "Syarat Kenaikan Pangkat Pilihan",
+        "links": []
+      },
+      {
+        "text": "Syarat KP Pilihan.pdf",
+        "links": []
+      },
+      {
+        "text": "Syarat Kenaikan Pangkat Reguler",
+        "links": []
+      },
+      {
+        "text": "Syarat KP Reguler.pdf",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling": {
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling",
+    "title": "SPBU - Konseling",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Konseling",
+        "links": []
+      },
+      {
+        "text": "Flyer",
+        "links": []
+      },
+      {
+        "text": "SK Konseling",
+        "links": []
+      },
+      {
+        "text": "Tim pelayanan konseling pegawai BPS Nunukan.pdf",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/layanan-kepegawaian/usul-gelar": {
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/usul-gelar",
+    "title": "SPBU - Usul Gelar",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Usul Gelar",
+        "links": []
+      },
+      {
+        "text": "Alur Pengajuan Usul Gelar PNS.pdf",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/struktur-organisasi-dan-statistik-kepegawaian": {
+    "url": "/view/spbu-6504/kepegawaian/struktur-organisasi-dan-statistik-kepegawaian",
+    "title": "SPBU - Struktur Organisasi dan Statistik Kepegawaian",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Struktur Organisasi dan Statistik Kepegawaian",
+        "links": []
+      },
+      {
+        "text": "Struktur Organisasi BPS Nunukan.pdf",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/sapa-360": {
+    "url": "/view/spbu-6504/kepegawaian/sapa-360",
+    "title": "SPBU - SAPA \"360\"",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "SAPA \"360\"",
+        "links": []
+      },
+      {
+        "text": "Fitur ini dibuat oleh Febrian Hidayatullah - 2025",
+        "links": []
+      },
+      {
+        "text": "SAPA'360 (Sistem Aspirasi Penilaian Pegawai 360 Derajat) merupakan pengembangan dari inovasi sebelumnya, yaitu StepApp. Sistem ini digunakan untuk menilai pegawai di BPS Kabupaten Nunukan secara menyeluruh dan berbasis pada nilai-nilai BerAKHLAK. Penilaian dilakukan secara anonim antarpegawai dengan menggunakan skala Likert 1–5.",
+        "links": []
+      },
+      {
+        "text": "Penilaian pegawai teladan di BPS Nunukan mempertimbangkan tiga aspek utama, yaitu nilai SKP, kedisiplinan, dan hasil penilaian SAPA'360 (BerAKHLAK, kerja sama, dan penampilan) dimana nilai kerja sama diambil dari nilai harmonis pada nilai BerAKHLAK. SAPA'360 bertujuan membangun budaya kerja yang positif, adil, dan apresiatif di lingkungan BPS Kabupaten Nunukan.",
+        "links": []
+      },
+      {
+        "text": "Indikator Penilaian",
+        "links": []
+      },
+      {
+        "text": "Link Penilaian Pegawai",
+        "links": []
+      },
+      {
+        "text": "Sertifikat",
+        "links": []
+      },
+      {
+        "text": "Lembar Kerja",
+        "links": []
+      },
+      {
+        "text": "Video Tutorial",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "/view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian",
+        "text": ""
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian",
+        "text": "Indikator Penilaian"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/sapa-360/link-penilaian-pegawai",
+        "text": "Link Penilaian Pegawai"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/sapa-360/sertifikat",
+        "text": ""
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/sapa-360/sertifikat",
+        "text": "Sertifikat"
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/sapa-360/lembar-kerja",
+        "text": ""
+      },
+      {
+        "href": "/view/spbu-6504/kepegawaian/sapa-360/lembar-kerja",
+        "text": "Lembar Kerja"
+      }
+    ]
+  },
+  "/view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian": {
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian",
+    "title": "SPBU - Indikator Penilaian",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "SAPA \"360\"",
+        "links": []
+      },
+      {
+        "text": "Fitur ini dibuat oleh Febrian Hidayatullah - 2025",
+        "links": []
+      },
+      {
+        "text": "Indikator Penilaian Pegawai Teladan Berbasis Nilai BerAKHLAK",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/kepegawaian/sapa-360/sertifikat": {
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/sertifikat",
+    "title": "SPBU - Sertifikat",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "SAPA \"360\"",
+        "links": []
+      },
+      {
+        "text": "Fitur ini dibuat oleh Febrian Hidayatullah - 2025",
+        "links": []
+      },
+      {
+        "text": "Sertifikat",
+        "links": []
+      },
+      {
+        "text": "Silahkan klik tombol di bawah untuk mengunduh sertifikat",
+        "links": []
+      },
+      {
+        "text": "masih belum tersedia",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://drive.google.com/uc?export=download&id=1HWALc5xiZIBNDq60cPGBnZMZPTTN4SMM",
+        "text": ""
+      },
+      {
+        "href": "https://drive.google.com/uc?export=download&id=1YeY7nDD3De4JjHxgqQuIl86RrG2ONhha",
+        "text": ""
+      },
+      {
+        "href": "https://drive.google.com/uc?export=download&id=1GFEnZTjtedhwSn2B7W_tqdX2NTDV0VMw",
+        "text": ""
+      }
+    ]
+  },
+  "/view/spbu-6504/kepegawaian/sapa-360/lembar-kerja": {
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/lembar-kerja",
+    "title": "SPBU - Lembar Kerja",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "SAPA \"360\"",
+        "links": []
+      },
+      {
+        "text": "Fitur ini dibuat oleh Febrian Hidayatullah - 2025",
+        "links": []
+      },
+      {
+        "text": "Lembar Kerja",
+        "links": []
+      },
+      {
+        "text": "Lembar Kerja",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://drive.google.com/open?id=1lMRFCht41HEz3OWPhFDbF3GsTXPXmdZMUo35unFCaQs",
+        "text": ""
+      }
+    ]
+  },
+  "/view/spbu-6504/kepegawaian/sapa-360/link-penilaian-pegawai": {
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/link-penilaian-pegawai",
+    "title": "SPBU - Link Penilaian Pegawai",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "SAPA \"360\"",
+        "links": []
+      },
+      {
+        "text": "Fitur ini dibuat oleh Febrian Hidayatullah - 2025",
+        "links": []
+      },
+      {
+        "text": "Link Penilaian Pegawai",
+        "links": []
+      },
+      {
+        "text": "Mohon kesediaan Bapak/Ibu untuk mengisi penilaian Pegawai Teladan melalui tautan berikut. Penilaian yang perlu diisi meliputi 3 kategori, yaitu:",
+        "links": []
+      },
+      {
+        "text": "Penilaian Pegawai ASN Teladan Triwulanan",
+        "links": []
+      },
+      {
+        "text": "Petugas PST Terbaik Triwulanan",
+        "links": []
+      },
+      {
+        "text": "Pegawai PPPK Teladan Triwulanan",
+        "links": []
+      },
+      {
+        "text": "Atas perhatian dan partisipasinya, kami ucapkan terima kasih.",
+        "links": []
+      },
+      {
+        "text": "Pegawai ASN Teladan",
+        "links": []
+      },
+      {
+        "text": "Petugas PST Terbaik",
+        "links": []
+      },
+      {
+        "text": "Pegawai PPPK Teladan",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://forms.gle/SNRB7w2k36KJsRTw8",
+        "text": ""
+      },
+      {
+        "href": "https://forms.gle/SNRB7w2k36KJsRTw8",
+        "text": "Pegawai ASN Teladan"
+      },
+      {
+        "href": "https://forms.gle/VVeouZJqBJoug7Jy5",
+        "text": ""
+      },
+      {
+        "href": "https://forms.gle/VVeouZJqBJoug7Jy5",
+        "text": "Petugas PST Terbaik"
+      },
+      {
+        "href": "https://forms.gle/7v2JpMBLbVpjuZR59",
+        "text": ""
+      },
+      {
+        "href": "https://forms.gle/7v2JpMBLbVpjuZR59",
+        "text": "Pegawai PPPK Teladan"
+      }
+    ]
+  },
+  "/view/spbu-6504/keuangan-dan-anggaran": {
+    "url": "/view/spbu-6504/keuangan-dan-anggaran",
+    "title": "SPBU - Keuangan dan Anggaran",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Keuangan dan Anggaran",
+        "links": []
+      },
+      {
+        "text": "Pedoman Administrasi Keuangan",
+        "links": [
+          "https://drive.google.com/drive/folders/13or-wbduoZ9zGYm3vlkKUm_FYurdYL5W?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini memuat pedoman resmi terkait tata kelola administrasi keuangan di BPS Kabupaten Nunukan.",
+        "links": []
+      },
+      {
+        "text": "Kartu Kendali SPM",
+        "links": [
+          "https://drive.google.com/drive/folders/1DQH3J9RcqHgS2RyYOCP8fJxp_Ey9tlpZ?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Dokumen internal yang digunakan untuk memonitor dan mengendalikan proses pengumpulan serta kelengkapan SPM",
+        "links": []
+      },
+      {
+        "text": "SBM-SHKS",
+        "links": [
+          "https://drive.google.com/drive/folders/1jZRYRa_6ud2mwvBiHDO8Nl89poNj-enS?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Informasi mengenai SBM (Standar Biaya Masukan) dan SHKS (Satuan Harga Kegiatan Statistik) yang digunakan dalam perencanaan dan pelaksanaan kegiatan statistik di BPS Kabupaten Nunukan",
+        "links": []
+      },
+      {
+        "text": "DIPA/POK",
+        "links": [
+          "https://drive.google.com/drive/folders/1s7ckoGHaN98_9L_OeZrLA6pmVV02nCZc?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Dokumen internal yang digunakan untuk memonitor dan mengendalikan proses pengumpulan serta kelengkapan SPM",
+        "links": []
+      },
+      {
+        "text": "Digitalisasi SPM",
+        "links": [
+          "https://docs.google.com/document/d/12bbR2RwrMi5kPfUhnjYRUd2JXVgfcBGI/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Informasi tentang sistem digitalisasi Surat Perintah Membayar (SPM) yang diterapkan di BPS Kabupaten Nunukan",
+        "links": []
+      },
+      {
+        "text": "Website Keuangan/Anggaran",
+        "links": [
+          "https://drive.google.com/drive/folders/1JcqJzabXu1cmbvIki7cGtWlJOo5cTsvp?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini menyediakan tautan dan informasi seputar sistem pengelolaan keuangan dan anggaran yang digunakan oleh BPS Kabupaten Nunukan",
+        "links": []
+      },
+      {
+        "text": "SPI",
+        "links": [
+          "https://drive.google.com/drive/folders/1PVzVhxG3hA2sXBL6olG0bOVDuyJxnLr_?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Informasi terkait pelaksanaan Survei Penilaian Integritas (SPI) di lingkungan BPS Kabupaten Nunukan. SPI bertujuan mengukur persepsi integritas dan risiko korupsi dalam penyelenggaraan layanan publik",
+        "links": []
+      },
+      {
+        "text": "E-Monev Bappenas",
+        "links": [
+          "https://drive.google.com/drive/folders/1juZQ_4feflY9JdA9X8Zaz0OGOAk0Ty_u?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini menautkan ke sistem E-Monev Bappenas yang digunakan untuk monitoring dan evaluasi pelaksanaan program/kegiatan yang didanai APBN",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://drive.google.com/drive/folders/13or-wbduoZ9zGYm3vlkKUm_FYurdYL5W?usp=drive_link",
+        "text": "Pedoman Administrasi Keuangan"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1DQH3J9RcqHgS2RyYOCP8fJxp_Ey9tlpZ?usp=drive_link",
+        "text": "Kartu Kendali SPM"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1jZRYRa_6ud2mwvBiHDO8Nl89poNj-enS?usp=drive_link",
+        "text": "SBM-SHKS"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1s7ckoGHaN98_9L_OeZrLA6pmVV02nCZc?usp=drive_link",
+        "text": "DIPA/POK"
+      },
+      {
+        "href": "https://docs.google.com/document/d/12bbR2RwrMi5kPfUhnjYRUd2JXVgfcBGI/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Digitalisasi SPM"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1JcqJzabXu1cmbvIki7cGtWlJOo5cTsvp?usp=drive_link",
+        "text": "Website Keuangan/Anggaran"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1PVzVhxG3hA2sXBL6olG0bOVDuyJxnLr_?usp=drive_link",
+        "text": "SPI"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1juZQ_4feflY9JdA9X8Zaz0OGOAk0Ty_u?usp=drive_link",
+        "text": "E-Monev Bappenas"
+      }
+    ]
+  },
+  "/view/spbu-6504/kearsipan": {
+    "url": "/view/spbu-6504/kearsipan",
+    "title": "SPBU - Kearsipan",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Kearsipan",
+        "links": []
+      },
+      {
+        "text": "Penomoran",
+        "links": [
+          "https://docs.google.com/document/d/1ue93Q0Lh_5DT0C_ACbEWpBeIrekeRltd/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Halaman ini memuat sistem dan pedoman penomoran surat dinas di BPS Kabupaten Nunukan",
+        "links": []
+      },
+      {
+        "text": "Tata Naskah Dinas",
+        "links": [
+          "https://docs.google.com/spreadsheets/d/1YtRVh0DVxPxssoo42HaHpDJkO6EJko6X/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Tata Naskah Dinas yang digunakan dalam penyusunan surat-menyurat resmi di BPS Kabupaten Nunukan. Tata naskah ini mengatur format, bahasa, dan struktur surat agar sesuai dengan ketentuan instansi pemerintah.",
+        "links": []
+      },
+      {
+        "text": "SK KPA",
+        "links": [
+          "https://drive.google.com/drive/folders/18Lp3E-Zv58K-deallbCpX8DLLAeOrgNm?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini memuat Salinan Surat Keputusan (SK) penunjukan Kuasa Pengguna Anggaran di BPS Kabupaten Nunukan. SK ini menjadi dasar pelaksanaan tanggung jawab pengelolaan anggaran oleh pejabat yang ditunjuk.",
+        "links": []
+      },
+      {
+        "text": "SK Kepala",
+        "links": [
+          "https://drive.google.com/drive/folders/1T4Z0RM8MNFZp1pRPAP_BRacU6WED1dX7?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Kumpulan SK (Surat Keputusan) yang ditetapkan oleh Kepala BPS Kabupaten Nunukan. SK ini mencakup berbagai keputusan internal terkait organisasi, kepegawaian, dan operasional.",
+        "links": []
+      },
+      {
+        "text": "Surat Masuk",
+        "links": [
+          "https://docs.google.com/document/d/1dngStS7Z8TNygEkNrexPECn4GTqVX1X2/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Halaman ini mendokumentasikan surat masuk resmi yang diterima oleh BPS Kabupaten Nunukan. Pencatatan surat masuk dilakukan secara sistematis sebagai bagian dari pengelolaan arsip dan tindak lanjut kegiatan.",
+        "links": []
+      },
+      {
+        "text": "Srikandi",
+        "links": [
+          "https://drive.google.com/drive/folders/1NIcIOkp95LnlwumxHKssn3y9b4V_j9wB?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini menginformasikan penggunaan aplikasi Srikandi (Sistem Informasi Kearsipan Dinamis Terintegrasi) di BPS Kabupaten Nunukan. Aplikasi ini digunakan untuk mengelola surat menyurat dan arsip elektronik secara digital dan efisien.",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://docs.google.com/document/d/1ue93Q0Lh_5DT0C_ACbEWpBeIrekeRltd/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Penomoran"
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1YtRVh0DVxPxssoo42HaHpDJkO6EJko6X/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Tata Naskah Dinas"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/18Lp3E-Zv58K-deallbCpX8DLLAeOrgNm?usp=drive_link",
+        "text": "SK KPA"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1T4Z0RM8MNFZp1pRPAP_BRacU6WED1dX7?usp=drive_link",
+        "text": "SK Kepala"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1dngStS7Z8TNygEkNrexPECn4GTqVX1X2/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Surat Masuk"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1NIcIOkp95LnlwumxHKssn3y9b4V_j9wB?usp=drive_link",
+        "text": "Srikandi"
+      }
+    ]
+  },
+  "/view/spbu-6504/kearsipan/format-dokumen": {
+    "url": "/view/spbu-6504/kearsipan/format-dokumen",
+    "title": "SPBU - Format Dokumen",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Format Dokumen",
+        "links": []
+      },
+      {
+        "text": "Surat Dinas Daerah Internal BPS",
+        "links": [
+          "https://docs.google.com/document/d/10KfEumJuZhna7rFrYSVrAklsNkNatar4/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Surat Dinas Daerah Eksternal BPS",
+        "links": [
+          "https://docs.google.com/document/d/1DnAETg8DCuh9YdosA2BzYnmhyL0-DVNr/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Surat Tugas Daerah",
+        "links": [
+          "https://docs.google.com/document/d/1PD5lyY71bYBHj3aKe3ht8AxzyIknO2Ee/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Undangan Internal/Eksternal Daerah",
+        "links": [
+          "https://docs.google.com/document/d/1jj0V4qdfnYeR9LKibIJRhH47844xQPbo/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Memorandum",
+        "links": [
+          "https://docs.google.com/document/d/1fTPqmOphR5aVhnKe57UWndLYWZoWz2Z1/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Nota Dinas",
+        "links": [
+          "https://docs.google.com/document/d/13fx_XKG9yX7p0kVF9AnRC0z_qxzQGGrM/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Surat Pengumuman",
+        "links": [
+          "https://docs.google.com/document/d/1GOwWIiV7pzIjFZMqB74zfTduoz7kQ_Ck/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Template SK",
+        "links": [
+          "https://docs.google.com/document/d/1_X0MRxBMYBpoyiG0J0UVlJK4empeIe2X/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Template Notula",
+        "links": [
+          "https://docs.google.com/document/d/1hchlkQESk9WanMtkw4j4gxoJDv-I9AqboTak3P23kOQ/edit?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Template KAK",
+        "links": [
+          "https://drive.google.com/drive/folders/1s_yQCbMjP9uMjlwn96sYDvV_1Xw5a2Ln?usp=drive_link"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "https://docs.google.com/document/d/10KfEumJuZhna7rFrYSVrAklsNkNatar4/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Surat Dinas Daerah Internal BPS"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1DnAETg8DCuh9YdosA2BzYnmhyL0-DVNr/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Surat Dinas Daerah Eksternal BPS"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1PD5lyY71bYBHj3aKe3ht8AxzyIknO2Ee/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Surat Tugas Daerah"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1jj0V4qdfnYeR9LKibIJRhH47844xQPbo/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Undangan Internal/Eksternal Daerah"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1fTPqmOphR5aVhnKe57UWndLYWZoWz2Z1/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Memorandum"
+      },
+      {
+        "href": "https://docs.google.com/document/d/13fx_XKG9yX7p0kVF9AnRC0z_qxzQGGrM/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Nota Dinas"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1GOwWIiV7pzIjFZMqB74zfTduoz7kQ_Ck/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Surat Pengumuman"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1_X0MRxBMYBpoyiG0J0UVlJK4empeIe2X/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Template SK"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1hchlkQESk9WanMtkw4j4gxoJDv-I9AqboTak3P23kOQ/edit?usp=drive_link",
+        "text": "Template Notula"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1s_yQCbMjP9uMjlwn96sYDvV_1Xw5a2Ln?usp=drive_link",
+        "text": "Template KAK"
+      }
+    ]
+  },
+  "/view/spbu-6504/kehumasan": {
+    "url": "/view/spbu-6504/kehumasan",
+    "title": "SPBU - Kehumasan",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Kehumasan",
+        "links": []
+      },
+      {
+        "text": "Pedoman dan SOP",
+        "links": [
+          "https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini berisi kumpulan pedoman dan Standar Operasional Prosedur (SOP) yang berlaku di BPS Kabupaten Nunukan. Dokumen ini menjadi acuan dalam pelaksanaan tugas agar berjalan tertib, efisien, dan sesuai standar.",
+        "links": []
+      },
+      {
+        "text": "Media Sosial",
+        "links": [
+          "https://sites.google.com/view/spbu-6504/kehumasan/media-sosial"
+        ]
+      },
+      {
+        "text": "Halaman ini menampilkan daftar akun resmi media sosial BPS Kabupaten Nunukan. Media sosial digunakan sebagai sarana publikasi data, edukasi statistik, dan interaksi dengan masyarakat.",
+        "links": []
+      },
+      {
+        "text": "Matriks Beban Kerja Humas & Protokoler",
+        "links": [
+          "https://docs.google.com/document/d/1cCfFAHjtg__CS6IzjRyA7FuXaCX8z9PH/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true"
+        ]
+      },
+      {
+        "text": "Halaman ini menyajikan Matriks Beban Kerja untuk bidang Humas dan Protokol (Humpro) di BPS Kabupaten Nunukan. Matriks ini menggambarkan rincian tugas dan frekuensi kegiatan untuk memastikan distribusi kerja yang proporsional.",
+        "links": []
+      },
+      {
+        "text": "Digitalisasi",
+        "links": [
+          "https://drive.google.com/drive/folders/1R88xtIr78LTdKg4dB9JKMuvCtf69i9S_?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini menampilkan berbagai inisiatif digitalisasi proses kerja di BPS Kabupaten Nunukan. Tujuannya adalah untuk meningkatkan efisiensi, transparansi, dan kualitas layanan statistik di era digital.",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://drive.google.com/drive/folders/1a1l8xk9zPGBFrZpisISea6M_46-jd_Vc?usp=drive_link",
+        "text": "Pedoman dan SOP"
+      },
+      {
+        "href": "https://sites.google.com/view/spbu-6504/kehumasan/media-sosial",
+        "text": "Media Sosial"
+      },
+      {
+        "href": "https://docs.google.com/document/d/1cCfFAHjtg__CS6IzjRyA7FuXaCX8z9PH/edit?usp=drive_link&ouid=103727162936966657088&rtpof=true&sd=true",
+        "text": "Matriks Beban Kerja Humas & Protokoler"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1R88xtIr78LTdKg4dB9JKMuvCtf69i9S_?usp=drive_link",
+        "text": "Digitalisasi"
+      }
+    ]
+  },
+  "/view/spbu-6504/kehumasan/pedoman-dan-sop": {
+    "url": "/view/spbu-6504/kehumasan/pedoman-dan-sop",
+    "title": "SPBU - Pedoman dan SOP",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Pedoman dan SOP",
+        "links": []
+      },
+      {
+        "text": "Buku Pedoman Pengelolaan Media Sosial BPS",
+        "links": [
+          "http://s.bps.go.id/BukuMedsosBPS"
+        ]
+      },
+      {
+        "text": "SOP",
+        "links": [
+          "https://drive.google.com/drive/folders/10SdR3MfB2EiNCKOfkrr1RyiOUfFqMo34"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "http://s.bps.go.id/BukuMedsosBPS",
+        "text": "Buku Pedoman Pengelolaan Media Sosial BPS"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/10SdR3MfB2EiNCKOfkrr1RyiOUfFqMo34",
+        "text": "SOP"
+      }
+    ]
+  },
+  "/view/spbu-6504/kehumasan/media-sosial": {
+    "url": "/view/spbu-6504/kehumasan/media-sosial",
+    "title": "SPBU - Media Sosial",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Media Sosial",
+        "links": []
+      },
+      {
+        "text": "BPS Kabupaten Nunukan",
+        "links": [
+          "https://www.facebook.com/bpsnunukan"
+        ]
+      },
+      {
+        "text": "bpsk ab n unukan",
+        "links": [
+          "https://www.instagram.com/bpskabnunukan/"
+        ]
+      },
+      {
+        "text": "bpskabnunukan",
+        "links": [
+          "https://www.tiktok.com/@bpskabnunukan"
+        ]
+      },
+      {
+        "text": "BPS Kabupaten Nunukan",
+        "links": [
+          "https://www.youtube.com/@bpskabnunukan?sub_confirmation=1"
+        ]
+      },
+      {
+        "text": "WhatsApp VIRA",
+        "links": [
+          "https://wa.me/6285117006504"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "https://www.facebook.com/bpsnunukan",
+        "text": "BPS Kabupaten Nunukan"
+      },
+      {
+        "href": "https://www.instagram.com/bpskabnunukan/",
+        "text": "bpsk ab n unukan"
+      },
+      {
+        "href": "https://www.tiktok.com/@bpskabnunukan",
+        "text": "bpskabnunukan"
+      },
+      {
+        "href": "https://www.youtube.com/@bpskabnunukan?sub_confirmation=1",
+        "text": "BPS Kabupaten Nunukan"
+      },
+      {
+        "href": "https://wa.me/6285117006504",
+        "text": "WhatsApp VIRA"
+      }
+    ]
+  },
+  "/view/spbu-6504/hukum-dan-organisasi": {
+    "url": "/view/spbu-6504/hukum-dan-organisasi",
+    "title": "SPBU - Hukum dan Organisasi",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Hukum dan Organisasi",
+        "links": []
+      },
+      {
+        "text": "Peraturan Kepegawaian",
+        "links": [
+          "https://drive.google.com/drive/folders/1v4Yq9ckG00HRshiz0wFeWLQpKJpKgiQB?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini memuat regulasi yang mengatur hak, kewajiban, dan tata kelola kepegawaian di lingkungan BPS. Peraturan ini menjadi dasar dalam pengelolaan sumber daya manusia yang profesional dan berintegritas.",
+        "links": []
+      },
+      {
+        "text": "Perpres Nomor 11 Tahun 2024.pdf",
+        "links": []
+      },
+      {
+        "text": "Peraturan BKN Nomor 6 Tahun 2022.pdf",
+        "links": []
+      },
+      {
+        "text": "Peraturan BPS Nomor 3 2024.pdf",
+        "links": []
+      },
+      {
+        "text": "Peraturan BPS Nomor 4 Tahun 2022.PDF",
+        "links": []
+      },
+      {
+        "text": "PP Nomor 94 Tahun 2021.pdf",
+        "links": []
+      },
+      {
+        "text": "Kepka Nomor 182 Tahun 2024.pdf",
+        "links": []
+      },
+      {
+        "text": "Surat Edaran Kepala BKN Nomor 16 Tahun 2023.pdf",
+        "links": []
+      },
+      {
+        "text": "Surat Edaran Kepala BPS No 2 Tahun 2024.pdf",
+        "links": []
+      },
+      {
+        "text": "Peraturan Keuangan",
+        "links": [
+          "https://drive.google.com/drive/folders/1DMTnuvOKierlgobwMt-sCeL55S5K6Kd4?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini berisi peraturan yang mengatur pengelolaan anggaran dan keuangan di BPS Kabupaten Nunukan. Dokumen ini menjadi rujukan dalam menjalankan administrasi keuangan yang akuntabel dan sesuai ketentuan.",
+        "links": []
+      },
+      {
+        "text": "PMK Nomor 210 Tahun 2022.pdf",
+        "links": []
+      },
+      {
+        "text": "PMK Nomor 62 Tahun 2023.pdf",
+        "links": []
+      },
+      {
+        "text": "PMK Nomor 119 Tahun 2023.pdf",
+        "links": []
+      },
+      {
+        "text": "Perka BPS Nomor 165 Tahun 2024.pdf",
+        "links": []
+      },
+      {
+        "text": "Perka BPS Nomor 115 Tahun 2024 .pdf",
+        "links": []
+      },
+      {
+        "text": "Peraturan SAKIP",
+        "links": [
+          "https://drive.google.com/drive/folders/1rn2SLfMBGUI6CuwYChFNQ_zIRbsHFzBB?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini menyediakan peraturan dan pedoman pelaksanaan SAKIP di lingkungan BPS. SAKIP digunakan untuk memastikan pelaksanaan program kerja yang terukur, efektif, dan akuntabel.",
+        "links": []
+      },
+      {
+        "text": "Permen Nomor 53 Tahun 2014",
+        "links": []
+      },
+      {
+        "text": "Peraturan Kepala BPS Nomor 3 Tahun 2022.pdf",
+        "links": []
+      },
+      {
+        "text": "Peraturan Tentang Organisasi BPS",
+        "links": [
+          "https://drive.google.com/drive/folders/1a2DjVxBkF07hiNzNHhB37BiVf8ieg9Wl?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini memuat dasar hukum dan struktur organisasi BPS secara nasional maupun di tingkat daerah. Informasi ini menjelaskan tugas, fungsi, dan kedudukan unit kerja dalam pelaksanaan statistik.",
+        "links": []
+      },
+      {
+        "text": "Perpres Nomor 86 Tahun 2007.pdf",
+        "links": []
+      },
+      {
+        "text": "Peraturan BPS Nomor 7 Tahun 2020",
+        "links": []
+      },
+      {
+        "text": "PP Nomor 51 Tahun 1999.pdf",
+        "links": []
+      },
+      {
+        "text": "Perka BPS Nomor 5 Tahun 2023.pdf",
+        "links": []
+      },
+      {
+        "text": "Kepka Mitra Statistik 2024",
+        "links": [
+          "https://drive.google.com/drive/folders/1zeyj6XXJonuWnmgCWQlboZJPdAdVfcZV?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini berisi Keputusan Kepala BPS yang mengatur pelibatan dan pengelolaan mitra statistik. Dokumen ini menjadi dasar hukum dalam penugasan mitra pada berbagai kegiatan survei dan sensus.",
+        "links": []
+      },
+      {
+        "text": "Kepka Mitra Statistik Tahun 2024.pdf",
+        "links": []
+      },
+      {
+        "text": "Peraturan Lain",
+        "links": [
+          "https://drive.google.com/drive/folders/1FepgCmOkR05uhub22LiVG30e6kGZxDJN?usp=drive_link"
+        ]
+      },
+      {
+        "text": "Halaman ini menghimpun berbagai peraturan lain yang relevan dengan pelaksanaan tugas BPS Kabupaten Nunukan. Termasuk di dalamnya adalah regulasi pendukung yang tidak tercakup dalam kategori utama.",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://drive.google.com/drive/folders/1v4Yq9ckG00HRshiz0wFeWLQpKJpKgiQB?usp=drive_link",
+        "text": "Peraturan Kepegawaian"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1DMTnuvOKierlgobwMt-sCeL55S5K6Kd4?usp=drive_link",
+        "text": "Peraturan Keuangan"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1rn2SLfMBGUI6CuwYChFNQ_zIRbsHFzBB?usp=drive_link",
+        "text": "Peraturan SAKIP"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1a2DjVxBkF07hiNzNHhB37BiVf8ieg9Wl?usp=drive_link",
+        "text": "Peraturan Tentang Organisasi BPS"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1zeyj6XXJonuWnmgCWQlboZJPdAdVfcZV?usp=drive_link",
+        "text": "Kepka Mitra Statistik 2024"
+      },
+      {
+        "href": "https://drive.google.com/drive/folders/1FepgCmOkR05uhub22LiVG30e6kGZxDJN?usp=drive_link",
+        "text": "Peraturan Lain"
+      }
+    ]
+  },
+  "/view/spbu-6504/persediaan-dan-bmn": {
+    "url": "/view/spbu-6504/persediaan-dan-bmn",
+    "title": "SPBU - Persediaan dan BMN",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Persediaan dan BMN",
+        "links": []
+      },
+      {
+        "text": "Fitur ini dibuat oleh Raisa Farihah - 2025",
+        "links": []
+      },
+      {
+        "text": "Form Pengambilan Barang Persediaan",
+        "links": [
+          "http://s.bps.go.id/PengambiBarangPersediaan6504"
+        ]
+      },
+      {
+        "text": "Persetujuan Pengambilan Barang Persediaan",
+        "links": [
+          "http://s.bps.go.id/PersetujuanPengambilanBarang6504"
+        ]
+      },
+      {
+        "text": "Kartu Kendali Barang Persediaan (Update Stock)",
+        "links": [
+          "http://s.bps.go.id/KartuKendaliBarangPersediaan6504"
+        ]
+      },
+      {
+        "text": "🔒 Arsip BMN dan Persediaan 🔒",
+        "links": []
+      },
+      {
+        "text": "Laporan Kondisi Barang",
+        "links": [
+          "http://s.bps.go.id/LaporanKondisiBarang6504"
+        ]
+      },
+      {
+        "text": "Daftar BMN",
+        "links": [
+          "http://s.bps.go.id/DaftarBMN6504"
+        ]
+      },
+      {
+        "text": "Laporan BMN",
+        "links": [
+          "http://s.bps.go.id/LaporanBMN6504"
+        ]
+      },
+      {
+        "text": "Laporan Persediaan",
+        "links": [
+          "http://s.bps.go.id/LaporanPersediaan6504"
+        ]
+      },
+      {
+        "text": "STNK dan BPKB",
+        "links": [
+          "http://s.bps.go.id/BPKB_STNK6504"
+        ]
+      },
+      {
+        "text": "Risalah Lelang",
+        "links": [
+          "http://s.bps.go.id/RisalahLelang6504"
+        ]
+      },
+      {
+        "text": "Berita Acara Serah Terima",
+        "links": [
+          "http://s.bps.go.id/BAST6504"
+        ]
+      },
+      {
+        "text": "Sensus BMN 2025",
+        "links": [
+          "http://s.bps.go.id/SensusBMN6504_2025"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "http://s.bps.go.id/PengambiBarangPersediaan6504",
+        "text": "Form Pengambilan Barang Persediaan"
+      },
+      {
+        "href": "http://s.bps.go.id/PersetujuanPengambilanBarang6504",
+        "text": "Persetujuan Pengambilan Barang Persediaan"
+      },
+      {
+        "href": "http://s.bps.go.id/KartuKendaliBarangPersediaan6504",
+        "text": "Kartu Kendali Barang Persediaan (Update Stock)"
+      },
+      {
+        "href": "http://s.bps.go.id/LaporanKondisiBarang6504",
+        "text": "Laporan Kondisi Barang"
+      },
+      {
+        "href": "http://s.bps.go.id/DaftarBMN6504",
+        "text": "Daftar BMN"
+      },
+      {
+        "href": "http://s.bps.go.id/LaporanBMN6504",
+        "text": "Laporan BMN"
+      },
+      {
+        "href": "http://s.bps.go.id/LaporanPersediaan6504",
+        "text": "Laporan Persediaan"
+      },
+      {
+        "href": "http://s.bps.go.id/BPKB_STNK6504",
+        "text": "STNK dan BPKB"
+      },
+      {
+        "href": "http://s.bps.go.id/RisalahLelang6504",
+        "text": "Risalah Lelang"
+      },
+      {
+        "href": "http://s.bps.go.id/BAST6504",
+        "text": "Berita Acara Serah Terima"
+      },
+      {
+        "href": "http://s.bps.go.id/SensusBMN6504_2025",
+        "text": "Sensus BMN 2025"
+      }
+    ]
+  },
+  "/view/spbu-6504/perlengkapan-dan-rumah-tangga": {
+    "url": "/view/spbu-6504/perlengkapan-dan-rumah-tangga",
+    "title": "SPBU - Perlengkapan dan Rumah Tangga",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Perlengkapan dan Rumah Tangga",
+        "links": []
+      },
+      {
+        "text": "Form Pengembangan Kantor",
+        "links": [
+          "https://docs.google.com/forms/d/e/1FAIpQLSeQ6c1BJERMBtWTeN95pMr_ib3df8xb4SnHRoVFCmUPSiXO-Q/viewform"
+        ]
+      },
+      {
+        "text": "Halaman ini menyediakan formulir terkait usulan atau kebutuhan pengembangan kantor, baik dari sisi sarana prasarana maupun lingkungan kerja. Form ini digunakan untuk menghimpun masukan dalam rangka peningkatan kualitas layanan dan kenyamanan kerja.",
+        "links": []
+      },
+      {
+        "text": "Tentang Pegawai Outsourching",
+        "links": []
+      },
+      {
+        "text": "Halaman ini berisi informasi mengenai status, tugas, dan pengelolaan pegawai outsourcing di BPS Kabupaten Nunukan. Pegawai outsourcing membantu mendukung kegiatan operasional non-statistik sesuai dengan ketentuan yang berlaku.",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSeQ6c1BJERMBtWTeN95pMr_ib3df8xb4SnHRoVFCmUPSiXO-Q/viewform",
+        "text": "Form Pengembangan Kantor"
+      }
+    ]
+  },
+  "/view/spbu-6504/perlengkapan-dan-rumah-tangga/tentang-pegawai-outsourching": {
+    "url": "/view/spbu-6504/perlengkapan-dan-rumah-tangga/tentang-pegawai-outsourching",
+    "title": "SPBU - Tentang Pegawai Outsourching",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Tentang Pegawai Outsourcing",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/se2026": {
+    "url": "/view/spbu-6504/se2026",
+    "title": "SPBU - SENSUS EKONOMI 2026",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "SENSUS EKONOMI 2026",
+        "links": []
+      },
+      {
+        "text": "SPREADSHEET SENSUS EKONOMI 2026 BPS KABUPATEN NUNUKAN",
+        "links": []
+      },
+      {
+        "text": "SE20266504",
+        "links": []
+      },
+      {
+        "text": "SURAT DUKUNGAN SENSUS EKONOMI OLEH K/L/D/I DI KABUPATEN NUNUKAN",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://drive.google.com/open?id=10UMaBhRKmiVPX4Hn1SFZR4SCz8RHcE80KXKkj0RWYCM",
+        "text": ""
+      },
+      {
+        "href": "https://docs.google.com/folderview?id=1aWz4l9qjGDHSOIqVq3-3sDaQcA89PWZ1",
+        "text": ""
+      }
+    ]
+  },
+  "/view/spbu-6504/se2026/bidang-administrasi-dan-hubungan-masyarakat": {
+    "url": "/view/spbu-6504/se2026/bidang-administrasi-dan-hubungan-masyarakat",
+    "title": "SPBU - Bidang Administrasi dan  Hubungan Masyarakat",
+    "blocks": [],
+    "links": []
+  },
+  "/view/spbu-6504/se2026/bidang-teknis-pendataan-dan-manajemen-lapangan": {
+    "url": "/view/spbu-6504/se2026/bidang-teknis-pendataan-dan-manajemen-lapangan",
+    "title": "SPBU - Bidang Teknis Pendataan dan Manajemen Lapangan",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Bidang Teknis Pendataan dan Manajemen Lapangan",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/se2026/bidang-pengolahan-teknologi-informasi-dan-diseminasi": {
+    "url": "/view/spbu-6504/se2026/bidang-pengolahan-teknologi-informasi-dan-diseminasi",
+    "title": "SPBU - Bidang Pengolahan, Teknologi Informasi dan Diseminasi",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Bidang Pengolahan, Teknologi Informasi dan Diseminasi",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/se2026/bidang-analisis-kualitas-data-dan-manajemen-risiko": {
+    "url": "/view/spbu-6504/se2026/bidang-analisis-kualitas-data-dan-manajemen-risiko",
+    "title": "SPBU - Bidang Analisis, Kualitas Data dan Manajemen Risiko",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Bidang Analisis, Kualitas Data dan Manajemen Risiko",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/masterlink": {
+    "url": "/view/spbu-6504/masterlink",
+    "title": "SPBU - Masterlink",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Masterlink",
+        "links": []
+      },
+      {
+        "text": "Website Keuangan",
+        "links": []
+      },
+      {
+        "text": "SAKIP",
+        "links": []
+      },
+      {
+        "text": "EPSS dan Desa Cantik",
+        "links": []
+      },
+      {
+        "text": "Inovasi",
+        "links": []
+      },
+      {
+        "text": "Kepegawaian",
+        "links": []
+      },
+      {
+        "text": "Kunci Host 4 digit idkantor + 2 digit terakhir idkantor",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://spanint.kemenkeu.go.id/spanint/latest/app/",
+        "text": ""
+      },
+      {
+        "href": "https://sakti.kemenkeu.go.id/",
+        "text": ""
+      },
+      {
+        "href": "https://monsakti.kemenkeu.go.id/",
+        "text": ""
+      },
+      {
+        "href": "https://satudja.kemenkeu.go.id/login?q=0e8b2",
+        "text": ""
+      },
+      {
+        "href": "https://digit.kemenkeu.go.id/oauth2?response_type=code&client_id=3b955a8f5d5d1d584fd31428d9df556d&redirect_uri=https://gaji.kemenkeu.go.id/ws-gaji/oauth2callback&state=12345",
+        "text": ""
+      },
+      {
+        "href": "https://backoffice.bps.go.id/",
+        "text": ""
+      },
+      {
+        "href": "https://sites.google.com/view/simbara/home",
+        "text": ""
+      },
+      {
+        "href": "https://monev.bps.go.id/monevnew/index.php?r=site/login",
+        "text": ""
+      },
+      {
+        "href": "https://sinergi.web.bps.go.id/",
+        "text": ""
+      },
+      {
+        "href": "https://esr.menpan.go.id/",
+        "text": ""
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1CLWTOAQD_hJvhsmBWXERn_dXwSWeyqBs4cUGzD0hklc/edit",
+        "text": ""
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1lg6MZRKfLxEDOTSp8-7aDdsk_564OG1X1NUwFDTJjM4/edit",
+        "text": ""
+      },
+      {
+        "href": "https://docs.google.com/spreadsheets/d/1VK2JCM8UV763IjLo1VrSivifz7EI3rs83gH2RUQQTBE/edit",
+        "text": ""
+      },
+      {
+        "href": "https://s.id/raburebi",
+        "text": ""
+      },
+      {
+        "href": "https://spartan.bpsnunukan.id/",
+        "text": ""
+      },
+      {
+        "href": "https://lms.bpsnunukan.id/",
+        "text": ""
+      },
+      {
+        "href": "http://wa.me/6285117006504",
+        "text": ""
+      },
+      {
+        "href": "https://webapps.bps.go.id/kipapp/#/auth/login",
+        "text": ""
+      },
+      {
+        "href": "https://sipecut.bps.go.id/",
+        "text": ""
+      },
+      {
+        "href": "https://sdm.bps.go.id/siimut/web/",
+        "text": ""
+      },
+      {
+        "href": "https://asndigital.bkn.go.id/",
+        "text": ""
+      },
+      {
+        "href": "https://jafung.bps.go.id/ukom/site/index",
+        "text": ""
+      },
+      {
+        "href": "https://us06web.zoom.us/j/4934731789?pwd=2bpLBMN7d6i9GKbzQUEJUWACdUKvEi.1",
+        "text": ""
+      }
+    ]
+  },
+  "/view/spbu-6504/masterlink/database-mitra-2026-dan-yang-terblacklist": {
+    "url": "/view/spbu-6504/masterlink/database-mitra-2026-dan-yang-terblacklist",
+    "title": "SPBU - Database Mitra 2026 dan Yang terblacklist",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Database Mitra 2026 yang tersedia & terblacklist",
+        "links": []
+      },
+      {
+        "text": "🔒 Tabel Mitra Tersedia 🔒",
+        "links": []
+      },
+      {
+        "text": "Database Mitra 2026",
+        "links": []
+      }
+    ],
+    "links": [
+      {
+        "href": "https://drive.google.com/open?id=1s22HyVspQ_yPUjMpg3JWPToveTfZWn7pHdfCqzGmEVk",
+        "text": ""
+      }
+    ]
+  },
+  "/view/spbu-6504/bahan-paparan": {
+    "url": "/view/spbu-6504/bahan-paparan",
+    "title": "SPBU - Bahan Paparan Pimpinan",
+    "blocks": [
+      {
+        "text": "role=\"main\" tabindex=\"0\">",
+        "links": []
+      },
+      {
+        "text": "Bahan Paparan",
+        "links": []
+      },
+      {
+        "text": "BAHAN PAPARAN DINAMIKA PEMBANGUNAN DI KABUPATEN NUNUKAN TAHUN 2026",
+        "links": []
+      },
+      {
+        "text": "DINAMIKA PEMBANGUNAN DI KABUPATEN NUNUKAN TAHUN 2025.pdf",
+        "links": []
+      },
+      {
+        "text": "BAHAN PAPARAN KONTRIBUSI TENAGA KERJA TERHADAP PERTUMBUHAN EKONOMI DI KABUPATEN NUNUKAN TAHUN 2025",
+        "links": []
+      },
+      {
+        "text": "KONTRIBUSI TENAGA KERJA TERHADAP PERTUMBUHAN EKONOMI KABUPATEN NUNUKAN TAHUN 2025.pdf",
+        "links": []
+      },
+      {
+        "text": "BAHAN PAPARAN LANGKAH STRATEGIS PELAKSANAAN SENSUS EKONOMI 2026",
+        "links": []
+      },
+      {
+        "text": "BPS KABUPATEN NUNUKAN",
+        "links": []
+      },
+      {
+        "text": "LANGKAH STRATEGIS PELAKSANAAN SE2026 BPS KABUPATEN NUNUKAN.pdf",
+        "links": []
+      },
+      {
+        "text": "BAHAN PAPARAN PERAN BPS KABUPATEN NUNUKAN DALAM PEMUTAKHIRAN DTSEN",
+        "links": []
+      },
+      {
+        "text": "DI KABUPATEN NUNUKAN TAHUN 2026",
+        "links": []
+      },
+      {
+        "text": "PERAN BPS KABUPATEN NUNUKAN DALAM PEMUTAKHIRAN DTSEN KABUPATEN NUNUKAN TAHUN 2026.pdf",
+        "links": []
+      },
+      {
+        "text": "BAHAN PAPARAN PER KEMBANGAN HARGA BULAN JANUARI 2025 KABUPATEN NUNUKAN",
+        "links": []
+      },
+      {
+        "text": "PERKEMBANGAN HARGA BULAN JANUARI 2025 DI KABUPATEN NUNUKAN.pdf",
+        "links": []
+      }
+    ],
+    "links": []
+  },
+  "/view/spbu-6504/inovasi": {
+    "url": "/view/spbu-6504/inovasi",
+    "title": "SPBU - Inovasi",
+    "blocks": [],
+    "links": []
+  }
+}

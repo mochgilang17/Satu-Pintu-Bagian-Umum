@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototipe — Admin SPBU BPS Kabupaten Nunukan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="preview.css">
+<style>
+  .proto-note{background:#FFF8E6;border-bottom:1px solid #EBD9A8;color:#7A5A00;font-size:12px;text-align:center;padding:6px 16px}
+  body{background:var(--bg)}
+  .admin-shell{min-height:calc(100vh - 30px)}
+</style>
+</head>
+<body>
+<div class="proto-note">Prototipe desain Tahap 2 — data contoh, bukan data produksi.</div>
+
+<div class="admin-shell">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-mark">BPS</div>
+      <div>
+        <div class="name">SPBU</div>
+        <div class="sub">Admin Panel</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-group">
+        <div class="nav-label">Utama</div>
+        <a class="nav-item active" href="#"><i data-lucide="layout-dashboard" width="17" height="17"></i> Dashboard</a>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">Konten</div>
+        <a class="nav-item" href="#"><i data-lucide="folder-tree" width="17" height="17"></i> Kategori <span class="count">8</span></a>
+        <a class="nav-item" href="#"><i data-lucide="git-branch" width="17" height="17"></i> Subkategori <span class="count">12</span></a>
+        <a class="nav-item" href="#"><i data-lucide="file-text" width="17" height="17"></i> Konten <span class="count">127</span></a>
+        <a class="nav-item" href="#"><i data-lucide="paperclip" width="17" height="17"></i> Dokumen <span class="count">36</span></a>
+        <a class="nav-item" href="#"><i data-lucide="megaphone" width="17" height="17"></i> Pengumuman <span class="count">2</span></a>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">Sistem</div>
+        <a class="nav-item" href="#"><i data-lucide="users" width="17" height="17"></i> Pengguna <span class="count">3</span></a>
+        <a class="nav-item" href="#"><i data-lucide="settings" width="17" height="17"></i> Pengaturan</a>
+        <a class="nav-item" href="#"><i data-lucide="history" width="17" height="17"></i> Log Aktivitas</a>
+      </div>
+    </nav>
+
+    <div class="sidebar-foot">
+      <a class="nav-item" href="#"><i data-lucide="external-link" width="17" height="17"></i> Lihat portal</a>
+      <a class="nav-item" href="#"><i data-lucide="log-out" width="17" height="17"></i> Keluar</a>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <div class="admin-main">
+    <div class="topbar">
+      <div class="crumbs">
+        <span>Beranda</span>
+        <i data-lucide="chevron-right" width="13" height="13"></i>
+        <b>Dashboard</b>
+      </div>
+      <div class="topbar-right">
+        <button class="icon-btn" aria-label="Cari"><i data-lucide="search" width="17" height="17"></i></button>
+        <button class="icon-btn" aria-label="Notifikasi"><i data-lucide="bell" width="17" height="17"></i></button>
+        <button class="user-chip">
+          <span class="avatar">AD</span>
+          <span>Administrator</span>
+          <i data-lucide="chevron-down" width="14" height="14"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="admin-content">
+      <div class="flash">
+        <i data-lucide="check-circle-2" width="17" height="17"></i>
+        <span>Contoh notifikasi: data berhasil disimpan.</span>
+      </div>
+
+      <div class="page-head">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Ringkasan pengelolaan portal SPBU BPS Kabupaten Nunukan.</p>
+        </div>
+        <a class="btn btn-primary" href="#"><i data-lucide="plus" width="16" height="16"></i> Tambah konten</a>
+      </div>
+
+      <!-- Statistik -->
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div><div class="label">Total Kategori</div><div class="value">8</div><div class="delta">Seluruhnya aktif</div></div>
+          <div class="ico"><i data-lucide="folder-tree" width="19" height="19"></i></div>
+        </div>
+        <div class="stat-card">
+          <div><div class="label">Total Subkategori</div><div class="value">12</div><div class="delta">Tersebar di 5 kategori</div></div>
+          <div class="ico"><i data-lucide="git-branch" width="19" height="19"></i></div>
+        </div>
+        <div class="stat-card">
+          <div><div class="label">Total Konten</div><div class="value">127</div><div class="delta up">126 terbit · 1 draf</div></div>
+          <div class="ico"><i data-lucide="file-text" width="19" height="19"></i></div>
+        </div>
+        <div class="stat-card">
+          <div><div class="label">Total Dokumen</div><div class="value">36</div><div class="delta">PDF 35 · XLSX 1</div></div>
+          <div class="ico"><i data-lucide="paperclip" width="19" height="19"></i></div>
+        </div>
+        <div class="stat-card">
+          <div><div class="label">Total Pengguna</div><div class="value">3</div><div class="delta">2 admin · 1 user</div></div>
+          <div class="ico"><i data-lucide="users" width="19" height="19"></i></div>
+        </div>
+        <div class="stat-card">
+          <div><div class="label">Total Pengumuman</div><div class="value">2</div><div class="delta">1 terbit · 1 draf</div></div>
+          <div class="ico"><i data-lucide="megaphone" width="19" height="19"></i></div>
+        </div>
+      </div>
+
+      <!-- Aktivitas + aksi -->
+      <div class="admin-grid" style="margin-bottom:18px">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Aktivitas Terakhir</h2>
+            <a class="more" href="#">Lihat log →</a>
+          </div>
+          <ul class="activity">
+            <li>
+              <span class="dot"><i data-lucide="plus" width="14" height="14"></i></span>
+              <div>
+                <div class="txt"><b>Administrator</b> menambahkan konten <b>Matriks Beban Kerja 2026</b></div>
+                <div class="time">Hari ini, 10:24 · dari 127.0.0.1</div>
+              </div>
+            </li>
+            <li>
+              <span class="dot"><i data-lucide="pencil" width="14" height="14"></i></span>
+              <div>
+                <div class="txt"><b>Administrator</b> mengubah kategori <b>Keuangan dan Anggaran</b></div>
+                <div class="time">Hari ini, 09:58 · dari 127.0.0.1</div>
+              </div>
+            </li>
+            <li>
+              <span class="dot"><i data-lucide="upload" width="14" height="14"></i></span>
+              <div>
+                <div class="txt"><b>Administrator</b> mengunggah dokumen <b>Syarat KP Pilihan.pdf</b></div>
+                <div class="time">Hari ini, 09:41 · dari 127.0.0.1</div>
+              </div>
+            </li>
+            <li>
+              <span class="dot"><i data-lucide="log-in" width="14" height="14"></i></span>
+              <div>
+                <div class="txt"><b>Administrator</b> masuk ke sistem</div>
+                <div class="time">Hari ini, 08:02 · dari 127.0.0.1</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Aksi Cepat</h2></div>
+          <div class="quick-actions">
+            <a href="#"><i data-lucide="file-plus-2" width="16" height="16"></i> Tambah konten baru</a>
+            <a href="#"><i data-lucide="megaphone" width="16" height="16"></i> Buat pengumuman</a>
+            <a href="#"><i data-lucide="upload" width="16" height="16"></i> Unggah dokumen</a>
+            <a href="#"><i data-lucide="user-plus" width="16" height="16"></i> Tambah pengguna</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabel konten -->
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Konten Terbaru</h2>
+          <a class="more" href="#">Kelola semua →</a>
+        </div>
+        <div class="toolbar">
+          <div class="search">
+            <i data-lucide="search" width="15" height="15"></i>
+            <input type="search" placeholder="Cari judul konten…" aria-label="Cari judul konten">
+          </div>
+          <select aria-label="Filter kategori"><option>Semua kategori</option><option>Kepegawaian</option><option>Keuangan dan Anggaran</option></select>
+          <select aria-label="Filter jenis"><option>Semua jenis</option><option>Tautan</option><option>Dokumen</option><option>Informasi</option></select>
+          <select aria-label="Filter status"><option>Semua status</option><option>Terbit</option><option>Draf</option></select>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th scope="col" style="width:48px">No</th>
+                <th scope="col">Judul</th>
+                <th scope="col">Kategori</th>
+                <th scope="col">Jenis</th>
+                <th scope="col">Akses</th>
+                <th scope="col">Status</th>
+                <th scope="col" style="width:96px">Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td><div class="title">Matriks Beban Kerja 2026</div><div class="sub">/matriks-beban-kerja-2026</div></td>
+                <td>Kepegawaian</td>
+                <td><span class="badge badge-neutral">Tautan</span></td>
+                <td><span class="badge badge-info">Internal</span></td>
+                <td><span class="badge badge-success">Terbit</span></td>
+                <td>
+                  <div class="row-actions">
+                    <button class="icon-action" aria-label="Ubah"><i data-lucide="pencil" width="15" height="15"></i></button>
+                    <button class="icon-action danger" aria-label="Hapus"><i data-lucide="trash-2" width="15" height="15"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td><div class="title">Format Dokumen 2026</div><div class="sub">/format-dokumen-2026</div></td>
+                <td>Kearsipan</td>
+                <td><span class="badge badge-neutral">Tautan</span></td>
+                <td><span class="badge badge-info">Internal</span></td>
+                <td><span class="badge badge-success">Terbit</span></td>
+                <td>
+                  <div class="row-actions">
+                    <button class="icon-action" aria-label="Ubah"><i data-lucide="pencil" width="15" height="15"></i></button>
+                    <button class="icon-action danger" aria-label="Hapus"><i data-lucide="trash-2" width="15" height="15"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td><div class="title">Syarat Kenaikan Pangkat Pilihan</div><div class="sub">/syarat-kenaikan-pangkat-pilihan</div></td>
+                <td>Kepegawaian</td>
+                <td><span class="badge badge-neutral">Dokumen</span></td>
+                <td><span class="badge badge-success">Publik</span></td>
+                <td><span class="badge badge-success">Terbit</span></td>
+                <td>
+                  <div class="row-actions">
+                    <button class="icon-action" aria-label="Ubah"><i data-lucide="pencil" width="15" height="15"></i></button>
+                    <button class="icon-action danger" aria-label="Hapus"><i data-lucide="trash-2" width="15" height="15"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td><div class="title">DIPA/POK</div><div class="sub">/dipa-pok</div></td>
+                <td>Keuangan dan Anggaran</td>
+                <td><span class="badge badge-neutral">Tautan</span></td>
+                <td><span class="badge badge-info">Internal</span></td>
+                <td><span class="badge badge-warning">Draf</span></td>
+                <td>
+                  <div class="row-actions">
+                    <button class="icon-action" aria-label="Ubah"><i data-lucide="pencil" width="15" height="15"></i></button>
+                    <button class="icon-action danger" aria-label="Hapus"><i data-lucide="trash-2" width="15" height="15"></i></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td><div class="title">Peraturan BPS Nomor 3 Tahun 2024</div><div class="sub">/peraturan-bps-3-2024</div></td>
+                <td>Hukum dan Organisasi</td>
+                <td><span class="badge badge-neutral">Tautan</span></td>
+                <td><span class="badge badge-success">Publik</span></td>
+                <td><span class="badge badge-success">Terbit</span></td>
+                <td>
+                  <div class="row-actions">
+                    <button class="icon-action" aria-label="Ubah"><i data-lucide="pencil" width="15" height="15"></i></button>
+                    <button class="icon-action danger" aria-label="Hapus"><i data-lucide="trash-2" width="15" height="15"></i></button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <span class="current">1</span>
+          <a href="#">2</a>
+          <a href="#">3</a>
+          <a href="#">…</a>
+          <a href="#">13</a>
+          <a href="#" aria-label="Berikutnya">›</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>

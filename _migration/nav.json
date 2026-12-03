@@ -1,0 +1,357 @@
+[
+  {
+    "level": 1,
+    "url": "/view/spbu-6504/home",
+    "title": "Home"
+  },
+  {
+    "level": 1,
+    "url": "/view/spbu-6504/kepegawaian",
+    "title": "Kepegawaian"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kepegawaian/data-pegawai",
+    "title": "Data Pegawai"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian",
+    "title": "Layanan Kepegawaian"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-tugas-belajar",
+    "title": "Alur Tugas Belajar"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-izin-belajar",
+    "title": "Alur Izin Belajar"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/disiplin-kepegawaian",
+    "title": "Disiplin Kepegawaian"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu",
+    "title": "Kelengkapan Pembuatan KARIS/KARSU"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-kenaikan-pangkat",
+    "title": "Kelengkapan Kenaikan Pangkat"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling",
+    "title": "Konseling"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/usul-gelar",
+    "title": "Usul Gelar"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kepegawaian/struktur-organisasi-dan-statistik-kepegawaian",
+    "title": "Struktur Organisasi dan Statistik Kepegawaian"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360",
+    "title": "SAPA \"360\""
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian",
+    "title": "Indikator Penilaian"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/sertifikat",
+    "title": "Sertifikat"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/lembar-kerja",
+    "title": "Lembar Kerja"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/link-penilaian-pegawai",
+    "title": "Link Penilaian Pegawai"
+  },
+  {
+    "level": 1,
+    "url": "/view/spbu-6504/keuangan-dan-anggaran",
+    "title": "Keuangan dan Anggaran"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kearsipan",
+    "title": "Kearsipan"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kearsipan/format-dokumen",
+    "title": "Format Dokumen"
+  },
+  {
+    "level": 1,
+    "url": "/view/spbu-6504/kehumasan",
+    "title": "Kehumasan"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kehumasan/pedoman-dan-sop",
+    "title": "Pedoman dan SOP"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kehumasan/media-sosial",
+    "title": "Media Sosial"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/hukum-dan-organisasi",
+    "title": "Hukum dan Organisasi"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/persediaan-dan-bmn",
+    "title": "Persediaan dan BMN"
+  },
+  {
+    "level": 1,
+    "url": "/view/spbu-6504/perlengkapan-dan-rumah-tangga",
+    "title": "Perlengkapan dan Rumah Tangga"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/perlengkapan-dan-rumah-tangga/tentang-pegawai-outsourching",
+    "title": "Tentang Pegawai Outsourching"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/se2026",
+    "title": "SENSUS EKONOMI 2026"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/se2026/bidang-administrasi-dan-hubungan-masyarakat",
+    "title": "Bidang Administrasi dan  Hubungan Masyarakat"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/se2026/bidang-teknis-pendataan-dan-manajemen-lapangan",
+    "title": "Bidang Teknis Pendataan dan Manajemen Lapangan"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/se2026/bidang-pengolahan-teknologi-informasi-dan-diseminasi",
+    "title": "Bidang Pengolahan, Teknologi Informasi dan Diseminasi"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/se2026/bidang-analisis-kualitas-data-dan-manajemen-risiko",
+    "title": "Bidang Analisis, Kualitas Data dan Manajemen Risiko"
+  },
+  {
+    "level": 1,
+    "url": "/view/spbu-6504/masterlink",
+    "title": "Masterlink"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/masterlink/database-mitra-2026-dan-yang-terblacklist",
+    "title": "Database Mitra 2026 dan Yang terblacklist"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/bahan-paparan",
+    "title": "Bahan Paparan Pimpinan"
+  },
+  {
+    "level": 1,
+    "url": "/view/spbu-6504/inovasi",
+    "title": "Inovasi"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kepegawaian",
+    "title": "Kepegawaian"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/data-pegawai",
+    "title": "Data Pegawai"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian",
+    "title": "Layanan Kepegawaian"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-tugas-belajar",
+    "title": "Alur Tugas Belajar"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/alur-izin-belajar",
+    "title": "Alur Izin Belajar"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/disiplin-kepegawaian",
+    "title": "Disiplin Kepegawaian"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-pembuatan-kariskarsu",
+    "title": "Kelengkapan Pembuatan KARIS/KARSU"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/kelengkapan-kenaikan-pangkat",
+    "title": "Kelengkapan Kenaikan Pangkat"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/konseling",
+    "title": "Konseling"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/layanan-kepegawaian/usul-gelar",
+    "title": "Usul Gelar"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/struktur-organisasi-dan-statistik-kepegawaian",
+    "title": "Struktur Organisasi dan Statistik Kepegawaian"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360",
+    "title": "SAPA \"360\""
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/indikator-penilaian",
+    "title": "Indikator Penilaian"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/sertifikat",
+    "title": "Sertifikat"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/lembar-kerja",
+    "title": "Lembar Kerja"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/kepegawaian/sapa-360/link-penilaian-pegawai",
+    "title": "Link Penilaian Pegawai"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/keuangan-dan-anggaran",
+    "title": "Keuangan dan Anggaran"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kearsipan",
+    "title": "Kearsipan"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kearsipan/format-dokumen",
+    "title": "Format Dokumen"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/kehumasan",
+    "title": "Kehumasan"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kehumasan/pedoman-dan-sop",
+    "title": "Pedoman dan SOP"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/kehumasan/media-sosial",
+    "title": "Media Sosial"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/hukum-dan-organisasi",
+    "title": "Hukum dan Organisasi"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/persediaan-dan-bmn",
+    "title": "Persediaan dan BMN"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/perlengkapan-dan-rumah-tangga",
+    "title": "Perlengkapan dan Rumah Tangga"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/perlengkapan-dan-rumah-tangga/tentang-pegawai-outsourching",
+    "title": "Tentang Pegawai Outsourching"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/se2026",
+    "title": "SENSUS EKONOMI 2026"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/se2026/bidang-administrasi-dan-hubungan-masyarakat",
+    "title": "Bidang Administrasi dan  Hubungan Masyarakat"
+  },
+  {
+    "level": 4,
+    "url": "/view/spbu-6504/se2026/bidang-teknis-pendataan-dan-manajemen-lapangan",
+    "title": "Bidang Teknis Pendataan dan Manajemen Lapangan"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/se2026/bidang-pengolahan-teknologi-informasi-dan-diseminasi",
+    "title": "Bidang Pengolahan, Teknologi Informasi dan Diseminasi"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/se2026/bidang-analisis-kualitas-data-dan-manajemen-risiko",
+    "title": "Bidang Analisis, Kualitas Data dan Manajemen Risiko"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/masterlink",
+    "title": "Masterlink"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/masterlink/database-mitra-2026-dan-yang-terblacklist",
+    "title": "Database Mitra 2026 dan Yang terblacklist"
+  },
+  {
+    "level": 3,
+    "url": "/view/spbu-6504/bahan-paparan",
+    "title": "Bahan Paparan Pimpinan"
+  },
+  {
+    "level": 2,
+    "url": "/view/spbu-6504/inovasi",
+    "title": "Inovasi"
+  }
+]

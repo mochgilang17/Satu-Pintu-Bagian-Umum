@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototipe — Portal SPBU BPS Kabupaten Nunukan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="preview.css">
+<style>
+  .proto-note{background:#FFF8E6;border-bottom:1px solid #EBD9A8;color:#7A5A00;font-size:12px;text-align:center;padding:6px 16px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Langsung ke konten</a>
+<div class="proto-note">Prototipe desain Tahap 2 — data contoh, bukan data produksi.</div>
+
+<!-- Pita identitas -->
+<div class="topstrip">
+  <div class="container-x">
+    <span>Badan Pusat Statistik Kabupaten Nunukan<span class="sep">·</span><span class="hide-sm">Kalimantan Utara</span></span>
+    <span class="hide-sm"><a href="#">Beranda BPS</a><span class="sep">|</span><a href="#">bps6504@bps.go.id</a></span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="container-x">
+    <div class="brand">
+      <div class="brand-mark">BPS</div>
+      <div class="brand-text">
+        <div class="name">SPBU</div>
+        <div class="sub">Badan Pusat Statistik Kabupaten Nunukan</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Cari"><i data-lucide="search" width="18" height="18"></i></button>
+      <a class="btn btn-outline btn-sm" href="#"><i data-lucide="log-in" width="15" height="15"></i> Masuk</a>
+    </div>
+  </div>
+</header>
+
+<!-- Navigasi -->
+<nav class="mainnav" aria-label="Navigasi utama">
+  <div class="container-x">
+    <a class="active" href="#">Beranda</a>
+    <a href="#">Kategori</a>
+    <a href="#">Pengumuman</a>
+    <a href="#">Masterlink</a>
+    <a href="#">Tentang</a>
+  </div>
+</nav>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container-x">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Portal Internal Bagian Umum</span>
+          <h1>Selamat Datang di Portal SPBU</h1>
+          <p class="lede">Pusat Informasi dan Layanan Penunjang Bagian Umum BPS Kabupaten Nunukan. Temukan dokumen, pedoman, dan tautan kedinasan dalam satu tempat.</p>
+
+          <form class="searchbar" onsubmit="return false">
+            <i data-lucide="search" width="19" height="19"></i>
+            <input type="search" placeholder="Cari dokumen, layanan, atau kategori…" aria-label="Cari dokumen, layanan, atau kategori">
+            <button class="go" type="submit">Cari</button>
+          </form>
+
+          <div class="quick-terms">
+            <strong>Populer:</strong>
+            <a href="#">Surat Masuk</a>
+            <a href="#">SBM-SHKS</a>
+            <a href="#">Kenaikan Pangkat</a>
+            <a href="#">Daftar BMN</a>
+          </div>
+        </div>
+
+        <aside class="quickcard" aria-label="Akses cepat">
+          <div class="quickcard-head">Akses Cepat</div>
+          <ul>
+            <li><a href="#"><i data-lucide="table-2" width="16" height="16"></i> Data Pegawai</a></li>
+            <li><a href="#"><i data-lucide="clipboard-list" width="16" height="16"></i> Kartu Kendali SPM</a></li>
+            <li><a href="#"><i data-lucide="file-archive" width="16" height="16"></i> Srikandi</a></li>
+            <li><a href="#"><i data-lucide="landmark" width="16" height="16"></i> SAKTI Kemenkeu</a></li>
+            <li><a href="#"><i data-lucide="package-check" width="16" height="16"></i> Form Persediaan</a></li>
+            <li><a href="#"><i data-lucide="calendar-days" width="16" height="16"></i> Matriks Beban Kerja</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kategori -->
+  <section class="section">
+    <div class="container-x">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Delapan Kategori Utama</span>
+          <h2>Kategori Layanan</h2>
+        </div>
+        <a class="more" href="#">Lihat semua kategori →</a>
+      </div>
+
+      <div class="cat-grid">
+        <a class="cat-card" href="#">
+          <span class="num">01</span>
+          <span class="ico"><i data-lucide="users" width="21" height="21"></i></span>
+          <h3>Kepegawaian</h3>
+          <p>Data pegawai, struktur organisasi, layanan kepegawaian, dan penilaian pegawai.</p>
+          <div class="meta">20 konten · 4 subkategori</div>
+        </a>
+        <a class="cat-card" href="#">
+          <span class="num">02</span>
+          <span class="ico"><i data-lucide="wallet" width="21" height="21"></i></span>
+          <h3>Keuangan dan Anggaran</h3>
+          <p>Pedoman administrasi keuangan, kartu kendali SPM, SBM-SHKS, dan DIPA/POK.</p>
+          <div class="meta">8 konten</div>
+        </a>
+        <a class="cat-card" href="#">
+          <span class="num">03</span>
+          <span class="ico"><i data-lucide="archive" width="21" height="21"></i></span>
+          <h3>Kearsipan</h3>
+          <p>Penomoran surat, tata naskah dinas, surat keputusan, dan arsip digital.</p>
+          <div class="meta">16 konten · 1 subkategori</div>
+        </a>
+        <a class="cat-card" href="#">
+          <span class="num">04</span>
+          <span class="ico"><i data-lucide="megaphone" width="21" height="21"></i></span>
+          <h3>Kehumasan</h3>
+          <p>Pedoman dan SOP, kanal media sosial resmi, serta digitalisasi kehumasan.</p>
+          <div class="meta">11 konten · 2 subkategori</div>
+        </a>
+        <a class="cat-card" href="#">
+          <span class="num">05</span>
+          <span class="ico"><i data-lucide="scale" width="21" height="21"></i></span>
+          <h3>Hukum dan Organisasi</h3>
+          <p>Peraturan kepegawaian, keuangan, SAKIP, organisasi BPS, dan peraturan lain.</p>
+          <div class="meta">26 konten</div>
+        </a>
+        <a class="cat-card" href="#">
+          <span class="num">06</span>
+          <span class="ico"><i data-lucide="package" width="21" height="21"></i></span>
+          <h3>Persediaan dan BMN</h3>
+          <p>Formulir persediaan, kartu kendali stok, daftar dan laporan BMN.</p>
+          <div class="meta">11 konten</div>
+        </a>
+        <a class="cat-card" href="#">
+          <span class="num">07</span>
+          <span class="ico"><i data-lucide="building-2" width="21" height="21"></i></span>
+          <h3>Perlengkapan dan Rumah Tangga</h3>
+          <p>Formulir pengembangan kantor serta pengelolaan pegawai outsourcing.</p>
+          <div class="meta">4 konten · 1 subkategori</div>
+        </a>
+        <a class="cat-card" href="#">
+          <span class="num">08</span>
+          <span class="ico"><i data-lucide="link-2" width="21" height="21"></i></span>
+          <h3>Masterlink</h3>
+          <p>Aplikasi kedinasan, database mitra statistik, dan bahan paparan pimpinan.</p>
+          <div class="meta">31 konten · 4 subkategori</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pengumuman + terbaru -->
+  <section class="section" style="padding-top:0">
+    <div class="container-x">
+      <div class="split">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Pengumuman Terbaru</h2>
+            <a class="more" href="#">Semua pengumuman →</a>
+          </div>
+          <div class="panel-body">
+            <article class="announce-item">
+              <time datetime="2026-02-02"><b>02</b><span>Feb</span></time>
+              <div>
+                <h3><a href="#">Contoh judul pengumuman terbaru dari pengelola portal</a></h3>
+                <p>Ringkasan pengumuman akan tampil pada bagian ini, maksimal dua baris agar daftar tetap ringkas dan mudah dipindai.</p>
+                <div class="tagline"><span class="badge badge-info">Pengumuman</span> · Bagian Umum</div>
+              </div>
+            </article>
+            <article class="announce-item">
+              <time datetime="2026-01-28"><b>28</b><span>Jan</span></time>
+              <div>
+                <h3><a href="#">Contoh judul pengumuman kedua</a></h3>
+                <p>Isi ringkasan pengumuman kedua. Pengumuman berstatus draf tidak akan tampil pada halaman ini.</p>
+                <div class="tagline"><span class="badge badge-neutral">Informasi</span> · Kepegawaian</div>
+              </div>
+            </article>
+            <article class="announce-item">
+              <time datetime="2026-01-20"><b>20</b><span>Jan</span></time>
+              <div>
+                <h3><a href="#">Contoh judul pengumuman ketiga</a></h3>
+                <p>Ringkasan singkat pengumuman ketiga.</p>
+                <div class="tagline"><span class="badge badge-neutral">Informasi</span> · Kearsipan</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Konten Terbaru</h2>
+          </div>
+          <ul class="mini-list">
+            <li><a href="#"><div class="t">Matriks Beban Kerja 2026</div><div class="m">Kepegawaian · 2 hari lalu</div></a></li>
+            <li><a href="#"><div class="t">Format Dokumen 2026</div><div class="m">Kearsipan · 4 hari lalu</div></a></li>
+            <li><a href="#"><div class="t">Peraturan BPS Nomor 3 Tahun 2024</div><div class="m">Hukum dan Organisasi · 1 minggu lalu</div></a></li>
+            <li><a href="#"><div class="t">Bahan Paparan Pimpinan</div><div class="m">Masterlink · 1 minggu lalu</div></a></li>
+            <li><a href="#"><div class="t">Database Mitra 2026</div><div class="m">Masterlink · 2 minggu lalu</div></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container-x">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <div class="brand-mark">BPS</div>
+          <div class="name">SPBU BPS Kabupaten Nunukan</div>
+        </div>
+        <p>Jl. Bharatu Muh. Aldy, Kompleks Perkantoran Vertikal,<br>Nunukan Selatan, Kalimantan Utara 77482</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#">Kategori</a></li>
+          <li><a href="#">Pengumuman</a></li>
+          <li><a href="#">Pencarian</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li>Telp. (0556) 2027937</li>
+          <li>Fax. (0556) 2027938</li>
+          <li><a href="mailto:bps6504@bps.go.id">bps6504@bps.go.id</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>©2025 Badan Pusat Statistik Kabupaten Nunukan. Hak cipta dilindungi undang-undang.</span>
+      <span>Portal SPBU · Bagian Umum</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>
