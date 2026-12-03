@@ -12,7 +12,7 @@
     $filePercent = $fileTotal > 0 ? (int) round($stats['files_local'] / $fileTotal * 100) : 0;
 @endphp
 
-<x-layouts.admin title="Dashboard" subtitle="Ringkasan pengelolaan portal SPBU BPS Kabupaten Nunukan.">
+<x-layouts.admin title="Dashboard" subtitle="Ringkasan pengelolaan portal SPBU (Satu Pintu Bagian Umum) BPS Kabupaten Nunukan.">
     <div class="stat-grid">
         <div class="stat-card">
             <div>
